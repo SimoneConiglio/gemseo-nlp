@@ -1,0 +1,55 @@
+{
+  "problem": "HS014",
+  "number_of_variables": 2,
+  "objective_name": "f",
+  "constraints_names": [
+    "l",
+    "c"
+  ],
+  "algorithm_configuration": {
+    "configuration_name": "NLOPT_SLSQP",
+    "algorithm_settings_class": "gemseo.algos.opt.nlopt.settings.nlopt_slsqp_settings.NLOPT_SLSQP_Settings",
+    "algorithm_settings": {
+      "max_iter": 1000,
+      "stop_crit_n_x": 3
+    }
+  },
+  "execution_time": 0.0038257070000327076,
+  "history_items": [
+    {
+      "performance measure": 1.064238746019431,
+      "infeasibility measure": 0.9630851051233418,
+      "number of unsatisfied constraints": 2,
+      "elapsed time": 0.001107,
+      "number of discipline executions": 0
+    },
+    {
+      "performance measure": 1.2203381404906866,
+      "infeasibility measure": 0.010007677806400614,
+      "number of unsatisfied constraints": 1,
+      "elapsed time": 0.00163,
+      "number of discipline executions": 0
+    },
+    {
+      "performance measure": 1.388725887067472,
+      "infeasibility measure": 6.105045813417181e-06,
+      "number of unsatisfied constraints": 1,
+      "elapsed time": 0.001902,
+      "number of discipline executions": 0
+    },
+    {
+      "performance measure": 1.3934615039039209,
+      "infeasibility measure": 0.0,
+      "number of unsatisfied constraints": 0,
+      "elapsed time": 0.002202,
+      "number of discipline executions": 0
+    },
+    {
+      "performance measure": 1.3934649806874315,
+      "infeasibility measure": 0.0,
+      "number of unsatisfied constraints": 0,
+      "elapsed time": 0.002787,
+      "number of discipline executions": 0
+    }
+  ]
+}

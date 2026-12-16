@@ -1,0 +1,644 @@
+{
+    "IPOPT_LM": {
+        "HS006": [
+            "benchmarks/results/gemseo_benchmark/histories/IPOPT_LM/HS006/IPOPT_LM.1.json",
+            "benchmarks/results/gemseo_benchmark/histories/IPOPT_LM/HS006/IPOPT_LM.2.json",
+            "benchmarks/results/gemseo_benchmark/histories/IPOPT_LM/HS006/IPOPT_LM.3.json",
+            "benchmarks/results/gemseo_benchmark/histories/IPOPT_LM/HS006/IPOPT_LM.4.json",
+            "benchmarks/results/gemseo_benchmark/histories/IPOPT_LM/HS006/IPOPT_LM.5.json"
+        ],
+        "HS007": [
+            "benchmarks/results/gemseo_benchmark/histories/IPOPT_LM/HS007/IPOPT_LM.1.json",
+            "benchmarks/results/gemseo_benchmark/histories/IPOPT_LM/HS007/IPOPT_LM.2.json",
+            "benchmarks/results/gemseo_benchmark/histories/IPOPT_LM/HS007/IPOPT_LM.3.json",
+            "benchmarks/results/gemseo_benchmark/histories/IPOPT_LM/HS007/IPOPT_LM.4.json",
+            "benchmarks/results/gemseo_benchmark/histories/IPOPT_LM/HS007/IPOPT_LM.5.json"
+        ],
+        "HS010": [
+            "benchmarks/results/gemseo_benchmark/histories/IPOPT_LM/HS010/IPOPT_LM.1.json",
+            "benchmarks/results/gemseo_benchmark/histories/IPOPT_LM/HS010/IPOPT_LM.2.json",
+            "benchmarks/results/gemseo_benchmark/histories/IPOPT_LM/HS010/IPOPT_LM.3.json",
+            "benchmarks/results/gemseo_benchmark/histories/IPOPT_LM/HS010/IPOPT_LM.4.json",
+            "benchmarks/results/gemseo_benchmark/histories/IPOPT_LM/HS010/IPOPT_LM.5.json"
+        ],
+        "HS011": [
+            "benchmarks/results/gemseo_benchmark/histories/IPOPT_LM/HS011/IPOPT_LM.1.json",
+            "benchmarks/results/gemseo_benchmark/histories/IPOPT_LM/HS011/IPOPT_LM.2.json",
+            "benchmarks/results/gemseo_benchmark/histories/IPOPT_LM/HS011/IPOPT_LM.3.json",
+            "benchmarks/results/gemseo_benchmark/histories/IPOPT_LM/HS011/IPOPT_LM.4.json",
+            "benchmarks/results/gemseo_benchmark/histories/IPOPT_LM/HS011/IPOPT_LM.5.json"
+        ],
+        "HS014": [
+            "benchmarks/results/gemseo_benchmark/histories/IPOPT_LM/HS014/IPOPT_LM.1.json",
+            "benchmarks/results/gemseo_benchmark/histories/IPOPT_LM/HS014/IPOPT_LM.2.json",
+            "benchmarks/results/gemseo_benchmark/histories/IPOPT_LM/HS014/IPOPT_LM.3.json",
+            "benchmarks/results/gemseo_benchmark/histories/IPOPT_LM/HS014/IPOPT_LM.4.json",
+            "benchmarks/results/gemseo_benchmark/histories/IPOPT_LM/HS014/IPOPT_LM.5.json"
+        ],
+        "HS021": [
+            "benchmarks/results/gemseo_benchmark/histories/IPOPT_LM/HS021/IPOPT_LM.1.json",
+            "benchmarks/results/gemseo_benchmark/histories/IPOPT_LM/HS021/IPOPT_LM.2.json",
+            "benchmarks/results/gemseo_benchmark/histories/IPOPT_LM/HS021/IPOPT_LM.3.json",
+            "benchmarks/results/gemseo_benchmark/histories/IPOPT_LM/HS021/IPOPT_LM.4.json",
+            "benchmarks/results/gemseo_benchmark/histories/IPOPT_LM/HS021/IPOPT_LM.5.json"
+        ],
+        "HS028": [
+            "benchmarks/results/gemseo_benchmark/histories/IPOPT_LM/HS028/IPOPT_LM.1.json",
+            "benchmarks/results/gemseo_benchmark/histories/IPOPT_LM/HS028/IPOPT_LM.2.json",
+            "benchmarks/results/gemseo_benchmark/histories/IPOPT_LM/HS028/IPOPT_LM.3.json",
+            "benchmarks/results/gemseo_benchmark/histories/IPOPT_LM/HS028/IPOPT_LM.4.json",
+            "benchmarks/results/gemseo_benchmark/histories/IPOPT_LM/HS028/IPOPT_LM.5.json"
+        ],
+        "HS035": [
+            "benchmarks/results/gemseo_benchmark/histories/IPOPT_LM/HS035/IPOPT_LM.1.json",
+            "benchmarks/results/gemseo_benchmark/histories/IPOPT_LM/HS035/IPOPT_LM.2.json",
+            "benchmarks/results/gemseo_benchmark/histories/IPOPT_LM/HS035/IPOPT_LM.3.json",
+            "benchmarks/results/gemseo_benchmark/histories/IPOPT_LM/HS035/IPOPT_LM.4.json",
+            "benchmarks/results/gemseo_benchmark/histories/IPOPT_LM/HS035/IPOPT_LM.5.json"
+        ],
+        "HS040": [
+            "benchmarks/results/gemseo_benchmark/histories/IPOPT_LM/HS040/IPOPT_LM.1.json",
+            "benchmarks/results/gemseo_benchmark/histories/IPOPT_LM/HS040/IPOPT_LM.2.json",
+            "benchmarks/results/gemseo_benchmark/histories/IPOPT_LM/HS040/IPOPT_LM.3.json",
+            "benchmarks/results/gemseo_benchmark/histories/IPOPT_LM/HS040/IPOPT_LM.4.json",
+            "benchmarks/results/gemseo_benchmark/histories/IPOPT_LM/HS040/IPOPT_LM.5.json"
+        ],
+        "HS043": [
+            "benchmarks/results/gemseo_benchmark/histories/IPOPT_LM/HS043/IPOPT_LM.1.json",
+            "benchmarks/results/gemseo_benchmark/histories/IPOPT_LM/HS043/IPOPT_LM.2.json",
+            "benchmarks/results/gemseo_benchmark/histories/IPOPT_LM/HS043/IPOPT_LM.3.json",
+            "benchmarks/results/gemseo_benchmark/histories/IPOPT_LM/HS043/IPOPT_LM.4.json",
+            "benchmarks/results/gemseo_benchmark/histories/IPOPT_LM/HS043/IPOPT_LM.5.json"
+        ],
+        "HS048": [
+            "benchmarks/results/gemseo_benchmark/histories/IPOPT_LM/HS048/IPOPT_LM.1.json",
+            "benchmarks/results/gemseo_benchmark/histories/IPOPT_LM/HS048/IPOPT_LM.2.json",
+            "benchmarks/results/gemseo_benchmark/histories/IPOPT_LM/HS048/IPOPT_LM.3.json",
+            "benchmarks/results/gemseo_benchmark/histories/IPOPT_LM/HS048/IPOPT_LM.4.json",
+            "benchmarks/results/gemseo_benchmark/histories/IPOPT_LM/HS048/IPOPT_LM.5.json"
+        ],
+        "HS065": [
+            "benchmarks/results/gemseo_benchmark/histories/IPOPT_LM/HS065/IPOPT_LM.1.json",
+            "benchmarks/results/gemseo_benchmark/histories/IPOPT_LM/HS065/IPOPT_LM.2.json",
+            "benchmarks/results/gemseo_benchmark/histories/IPOPT_LM/HS065/IPOPT_LM.3.json",
+            "benchmarks/results/gemseo_benchmark/histories/IPOPT_LM/HS065/IPOPT_LM.4.json",
+            "benchmarks/results/gemseo_benchmark/histories/IPOPT_LM/HS065/IPOPT_LM.5.json"
+        ],
+        "HS071": [
+            "benchmarks/results/gemseo_benchmark/histories/IPOPT_LM/HS071/IPOPT_LM.1.json",
+            "benchmarks/results/gemseo_benchmark/histories/IPOPT_LM/HS071/IPOPT_LM.2.json",
+            "benchmarks/results/gemseo_benchmark/histories/IPOPT_LM/HS071/IPOPT_LM.3.json",
+            "benchmarks/results/gemseo_benchmark/histories/IPOPT_LM/HS071/IPOPT_LM.4.json",
+            "benchmarks/results/gemseo_benchmark/histories/IPOPT_LM/HS071/IPOPT_LM.5.json"
+        ],
+        "HS076": [
+            "benchmarks/results/gemseo_benchmark/histories/IPOPT_LM/HS076/IPOPT_LM.1.json",
+            "benchmarks/results/gemseo_benchmark/histories/IPOPT_LM/HS076/IPOPT_LM.2.json",
+            "benchmarks/results/gemseo_benchmark/histories/IPOPT_LM/HS076/IPOPT_LM.3.json",
+            "benchmarks/results/gemseo_benchmark/histories/IPOPT_LM/HS076/IPOPT_LM.4.json",
+            "benchmarks/results/gemseo_benchmark/histories/IPOPT_LM/HS076/IPOPT_LM.5.json"
+        ],
+        "Power2": [
+            "benchmarks/results/gemseo_benchmark/histories/IPOPT_LM/Power2/IPOPT_LM.1.json",
+            "benchmarks/results/gemseo_benchmark/histories/IPOPT_LM/Power2/IPOPT_LM.2.json",
+            "benchmarks/results/gemseo_benchmark/histories/IPOPT_LM/Power2/IPOPT_LM.3.json",
+            "benchmarks/results/gemseo_benchmark/histories/IPOPT_LM/Power2/IPOPT_LM.4.json",
+            "benchmarks/results/gemseo_benchmark/histories/IPOPT_LM/Power2/IPOPT_LM.5.json"
+        ]
+    },
+    "NLOPT_SLSQP": {
+        "HS006": [
+            "benchmarks/results/gemseo_benchmark/histories/NLOPT_SLSQP/HS006/NLOPT_SLSQP.1.json",
+            "benchmarks/results/gemseo_benchmark/histories/NLOPT_SLSQP/HS006/NLOPT_SLSQP.2.json",
+            "benchmarks/results/gemseo_benchmark/histories/NLOPT_SLSQP/HS006/NLOPT_SLSQP.3.json",
+            "benchmarks/results/gemseo_benchmark/histories/NLOPT_SLSQP/HS006/NLOPT_SLSQP.4.json",
+            "benchmarks/results/gemseo_benchmark/histories/NLOPT_SLSQP/HS006/NLOPT_SLSQP.5.json"
+        ],
+        "HS007": [
+            "benchmarks/results/gemseo_benchmark/histories/NLOPT_SLSQP/HS007/NLOPT_SLSQP.1.json",
+            "benchmarks/results/gemseo_benchmark/histories/NLOPT_SLSQP/HS007/NLOPT_SLSQP.2.json",
+            "benchmarks/results/gemseo_benchmark/histories/NLOPT_SLSQP/HS007/NLOPT_SLSQP.3.json",
+            "benchmarks/results/gemseo_benchmark/histories/NLOPT_SLSQP/HS007/NLOPT_SLSQP.4.json",
+            "benchmarks/results/gemseo_benchmark/histories/NLOPT_SLSQP/HS007/NLOPT_SLSQP.5.json"
+        ],
+        "HS010": [
+            "benchmarks/results/gemseo_benchmark/histories/NLOPT_SLSQP/HS010/NLOPT_SLSQP.1.json",
+            "benchmarks/results/gemseo_benchmark/histories/NLOPT_SLSQP/HS010/NLOPT_SLSQP.2.json",
+            "benchmarks/results/gemseo_benchmark/histories/NLOPT_SLSQP/HS010/NLOPT_SLSQP.3.json",
+            "benchmarks/results/gemseo_benchmark/histories/NLOPT_SLSQP/HS010/NLOPT_SLSQP.4.json",
+            "benchmarks/results/gemseo_benchmark/histories/NLOPT_SLSQP/HS010/NLOPT_SLSQP.5.json"
+        ],
+        "HS011": [
+            "benchmarks/results/gemseo_benchmark/histories/NLOPT_SLSQP/HS011/NLOPT_SLSQP.1.json",
+            "benchmarks/results/gemseo_benchmark/histories/NLOPT_SLSQP/HS011/NLOPT_SLSQP.2.json",
+            "benchmarks/results/gemseo_benchmark/histories/NLOPT_SLSQP/HS011/NLOPT_SLSQP.3.json",
+            "benchmarks/results/gemseo_benchmark/histories/NLOPT_SLSQP/HS011/NLOPT_SLSQP.4.json",
+            "benchmarks/results/gemseo_benchmark/histories/NLOPT_SLSQP/HS011/NLOPT_SLSQP.5.json"
+        ],
+        "HS014": [
+            "benchmarks/results/gemseo_benchmark/histories/NLOPT_SLSQP/HS014/NLOPT_SLSQP.1.json",
+            "benchmarks/results/gemseo_benchmark/histories/NLOPT_SLSQP/HS014/NLOPT_SLSQP.2.json",
+            "benchmarks/results/gemseo_benchmark/histories/NLOPT_SLSQP/HS014/NLOPT_SLSQP.3.json",
+            "benchmarks/results/gemseo_benchmark/histories/NLOPT_SLSQP/HS014/NLOPT_SLSQP.4.json",
+            "benchmarks/results/gemseo_benchmark/histories/NLOPT_SLSQP/HS014/NLOPT_SLSQP.5.json"
+        ],
+        "HS021": [
+            "benchmarks/results/gemseo_benchmark/histories/NLOPT_SLSQP/HS021/NLOPT_SLSQP.1.json",
+            "benchmarks/results/gemseo_benchmark/histories/NLOPT_SLSQP/HS021/NLOPT_SLSQP.2.json",
+            "benchmarks/results/gemseo_benchmark/histories/NLOPT_SLSQP/HS021/NLOPT_SLSQP.3.json",
+            "benchmarks/results/gemseo_benchmark/histories/NLOPT_SLSQP/HS021/NLOPT_SLSQP.4.json",
+            "benchmarks/results/gemseo_benchmark/histories/NLOPT_SLSQP/HS021/NLOPT_SLSQP.5.json"
+        ],
+        "HS028": [
+            "benchmarks/results/gemseo_benchmark/histories/NLOPT_SLSQP/HS028/NLOPT_SLSQP.1.json",
+            "benchmarks/results/gemseo_benchmark/histories/NLOPT_SLSQP/HS028/NLOPT_SLSQP.2.json",
+            "benchmarks/results/gemseo_benchmark/histories/NLOPT_SLSQP/HS028/NLOPT_SLSQP.3.json",
+            "benchmarks/results/gemseo_benchmark/histories/NLOPT_SLSQP/HS028/NLOPT_SLSQP.4.json",
+            "benchmarks/results/gemseo_benchmark/histories/NLOPT_SLSQP/HS028/NLOPT_SLSQP.5.json"
+        ],
+        "HS035": [
+            "benchmarks/results/gemseo_benchmark/histories/NLOPT_SLSQP/HS035/NLOPT_SLSQP.1.json",
+            "benchmarks/results/gemseo_benchmark/histories/NLOPT_SLSQP/HS035/NLOPT_SLSQP.2.json",
+            "benchmarks/results/gemseo_benchmark/histories/NLOPT_SLSQP/HS035/NLOPT_SLSQP.3.json",
+            "benchmarks/results/gemseo_benchmark/histories/NLOPT_SLSQP/HS035/NLOPT_SLSQP.4.json",
+            "benchmarks/results/gemseo_benchmark/histories/NLOPT_SLSQP/HS035/NLOPT_SLSQP.5.json"
+        ],
+        "HS040": [
+            "benchmarks/results/gemseo_benchmark/histories/NLOPT_SLSQP/HS040/NLOPT_SLSQP.1.json",
+            "benchmarks/results/gemseo_benchmark/histories/NLOPT_SLSQP/HS040/NLOPT_SLSQP.2.json",
+            "benchmarks/results/gemseo_benchmark/histories/NLOPT_SLSQP/HS040/NLOPT_SLSQP.3.json",
+            "benchmarks/results/gemseo_benchmark/histories/NLOPT_SLSQP/HS040/NLOPT_SLSQP.4.json",
+            "benchmarks/results/gemseo_benchmark/histories/NLOPT_SLSQP/HS040/NLOPT_SLSQP.5.json"
+        ],
+        "HS043": [
+            "benchmarks/results/gemseo_benchmark/histories/NLOPT_SLSQP/HS043/NLOPT_SLSQP.1.json",
+            "benchmarks/results/gemseo_benchmark/histories/NLOPT_SLSQP/HS043/NLOPT_SLSQP.2.json",
+            "benchmarks/results/gemseo_benchmark/histories/NLOPT_SLSQP/HS043/NLOPT_SLSQP.3.json",
+            "benchmarks/results/gemseo_benchmark/histories/NLOPT_SLSQP/HS043/NLOPT_SLSQP.4.json",
+            "benchmarks/results/gemseo_benchmark/histories/NLOPT_SLSQP/HS043/NLOPT_SLSQP.5.json"
+        ],
+        "HS048": [
+            "benchmarks/results/gemseo_benchmark/histories/NLOPT_SLSQP/HS048/NLOPT_SLSQP.1.json",
+            "benchmarks/results/gemseo_benchmark/histories/NLOPT_SLSQP/HS048/NLOPT_SLSQP.2.json",
+            "benchmarks/results/gemseo_benchmark/histories/NLOPT_SLSQP/HS048/NLOPT_SLSQP.3.json",
+            "benchmarks/results/gemseo_benchmark/histories/NLOPT_SLSQP/HS048/NLOPT_SLSQP.4.json",
+            "benchmarks/results/gemseo_benchmark/histories/NLOPT_SLSQP/HS048/NLOPT_SLSQP.5.json"
+        ],
+        "HS065": [
+            "benchmarks/results/gemseo_benchmark/histories/NLOPT_SLSQP/HS065/NLOPT_SLSQP.1.json",
+            "benchmarks/results/gemseo_benchmark/histories/NLOPT_SLSQP/HS065/NLOPT_SLSQP.2.json",
+            "benchmarks/results/gemseo_benchmark/histories/NLOPT_SLSQP/HS065/NLOPT_SLSQP.3.json",
+            "benchmarks/results/gemseo_benchmark/histories/NLOPT_SLSQP/HS065/NLOPT_SLSQP.4.json",
+            "benchmarks/results/gemseo_benchmark/histories/NLOPT_SLSQP/HS065/NLOPT_SLSQP.5.json"
+        ],
+        "HS071": [
+            "benchmarks/results/gemseo_benchmark/histories/NLOPT_SLSQP/HS071/NLOPT_SLSQP.1.json",
+            "benchmarks/results/gemseo_benchmark/histories/NLOPT_SLSQP/HS071/NLOPT_SLSQP.2.json",
+            "benchmarks/results/gemseo_benchmark/histories/NLOPT_SLSQP/HS071/NLOPT_SLSQP.3.json",
+            "benchmarks/results/gemseo_benchmark/histories/NLOPT_SLSQP/HS071/NLOPT_SLSQP.4.json",
+            "benchmarks/results/gemseo_benchmark/histories/NLOPT_SLSQP/HS071/NLOPT_SLSQP.5.json"
+        ],
+        "HS076": [
+            "benchmarks/results/gemseo_benchmark/histories/NLOPT_SLSQP/HS076/NLOPT_SLSQP.1.json",
+            "benchmarks/results/gemseo_benchmark/histories/NLOPT_SLSQP/HS076/NLOPT_SLSQP.2.json",
+            "benchmarks/results/gemseo_benchmark/histories/NLOPT_SLSQP/HS076/NLOPT_SLSQP.3.json",
+            "benchmarks/results/gemseo_benchmark/histories/NLOPT_SLSQP/HS076/NLOPT_SLSQP.4.json",
+            "benchmarks/results/gemseo_benchmark/histories/NLOPT_SLSQP/HS076/NLOPT_SLSQP.5.json"
+        ],
+        "Power2": [
+            "benchmarks/results/gemseo_benchmark/histories/NLOPT_SLSQP/Power2/NLOPT_SLSQP.1.json",
+            "benchmarks/results/gemseo_benchmark/histories/NLOPT_SLSQP/Power2/NLOPT_SLSQP.2.json",
+            "benchmarks/results/gemseo_benchmark/histories/NLOPT_SLSQP/Power2/NLOPT_SLSQP.3.json",
+            "benchmarks/results/gemseo_benchmark/histories/NLOPT_SLSQP/Power2/NLOPT_SLSQP.4.json",
+            "benchmarks/results/gemseo_benchmark/histories/NLOPT_SLSQP/Power2/NLOPT_SLSQP.5.json"
+        ]
+    },
+    "SLSQP": {
+        "HS006": [
+            "benchmarks/results/gemseo_benchmark/histories/SLSQP/HS006/SLSQP.1.json",
+            "benchmarks/results/gemseo_benchmark/histories/SLSQP/HS006/SLSQP.2.json",
+            "benchmarks/results/gemseo_benchmark/histories/SLSQP/HS006/SLSQP.3.json",
+            "benchmarks/results/gemseo_benchmark/histories/SLSQP/HS006/SLSQP.4.json",
+            "benchmarks/results/gemseo_benchmark/histories/SLSQP/HS006/SLSQP.5.json"
+        ],
+        "HS007": [
+            "benchmarks/results/gemseo_benchmark/histories/SLSQP/HS007/SLSQP.1.json",
+            "benchmarks/results/gemseo_benchmark/histories/SLSQP/HS007/SLSQP.2.json",
+            "benchmarks/results/gemseo_benchmark/histories/SLSQP/HS007/SLSQP.3.json",
+            "benchmarks/results/gemseo_benchmark/histories/SLSQP/HS007/SLSQP.4.json",
+            "benchmarks/results/gemseo_benchmark/histories/SLSQP/HS007/SLSQP.5.json"
+        ],
+        "HS010": [
+            "benchmarks/results/gemseo_benchmark/histories/SLSQP/HS010/SLSQP.1.json",
+            "benchmarks/results/gemseo_benchmark/histories/SLSQP/HS010/SLSQP.2.json",
+            "benchmarks/results/gemseo_benchmark/histories/SLSQP/HS010/SLSQP.3.json",
+            "benchmarks/results/gemseo_benchmark/histories/SLSQP/HS010/SLSQP.4.json",
+            "benchmarks/results/gemseo_benchmark/histories/SLSQP/HS010/SLSQP.5.json"
+        ],
+        "HS011": [
+            "benchmarks/results/gemseo_benchmark/histories/SLSQP/HS011/SLSQP.1.json",
+            "benchmarks/results/gemseo_benchmark/histories/SLSQP/HS011/SLSQP.2.json",
+            "benchmarks/results/gemseo_benchmark/histories/SLSQP/HS011/SLSQP.3.json",
+            "benchmarks/results/gemseo_benchmark/histories/SLSQP/HS011/SLSQP.4.json",
+            "benchmarks/results/gemseo_benchmark/histories/SLSQP/HS011/SLSQP.5.json"
+        ],
+        "HS014": [
+            "benchmarks/results/gemseo_benchmark/histories/SLSQP/HS014/SLSQP.1.json",
+            "benchmarks/results/gemseo_benchmark/histories/SLSQP/HS014/SLSQP.2.json",
+            "benchmarks/results/gemseo_benchmark/histories/SLSQP/HS014/SLSQP.3.json",
+            "benchmarks/results/gemseo_benchmark/histories/SLSQP/HS014/SLSQP.4.json",
+            "benchmarks/results/gemseo_benchmark/histories/SLSQP/HS014/SLSQP.5.json"
+        ],
+        "HS021": [
+            "benchmarks/results/gemseo_benchmark/histories/SLSQP/HS021/SLSQP.1.json",
+            "benchmarks/results/gemseo_benchmark/histories/SLSQP/HS021/SLSQP.2.json",
+            "benchmarks/results/gemseo_benchmark/histories/SLSQP/HS021/SLSQP.3.json",
+            "benchmarks/results/gemseo_benchmark/histories/SLSQP/HS021/SLSQP.4.json",
+            "benchmarks/results/gemseo_benchmark/histories/SLSQP/HS021/SLSQP.5.json"
+        ],
+        "HS028": [
+            "benchmarks/results/gemseo_benchmark/histories/SLSQP/HS028/SLSQP.1.json",
+            "benchmarks/results/gemseo_benchmark/histories/SLSQP/HS028/SLSQP.2.json",
+            "benchmarks/results/gemseo_benchmark/histories/SLSQP/HS028/SLSQP.3.json",
+            "benchmarks/results/gemseo_benchmark/histories/SLSQP/HS028/SLSQP.4.json",
+            "benchmarks/results/gemseo_benchmark/histories/SLSQP/HS028/SLSQP.5.json"
+        ],
+        "HS035": [
+            "benchmarks/results/gemseo_benchmark/histories/SLSQP/HS035/SLSQP.1.json",
+            "benchmarks/results/gemseo_benchmark/histories/SLSQP/HS035/SLSQP.2.json",
+            "benchmarks/results/gemseo_benchmark/histories/SLSQP/HS035/SLSQP.3.json",
+            "benchmarks/results/gemseo_benchmark/histories/SLSQP/HS035/SLSQP.4.json",
+            "benchmarks/results/gemseo_benchmark/histories/SLSQP/HS035/SLSQP.5.json"
+        ],
+        "HS040": [
+            "benchmarks/results/gemseo_benchmark/histories/SLSQP/HS040/SLSQP.1.json",
+            "benchmarks/results/gemseo_benchmark/histories/SLSQP/HS040/SLSQP.2.json",
+            "benchmarks/results/gemseo_benchmark/histories/SLSQP/HS040/SLSQP.3.json",
+            "benchmarks/results/gemseo_benchmark/histories/SLSQP/HS040/SLSQP.4.json",
+            "benchmarks/results/gemseo_benchmark/histories/SLSQP/HS040/SLSQP.5.json"
+        ],
+        "HS043": [
+            "benchmarks/results/gemseo_benchmark/histories/SLSQP/HS043/SLSQP.1.json",
+            "benchmarks/results/gemseo_benchmark/histories/SLSQP/HS043/SLSQP.2.json",
+            "benchmarks/results/gemseo_benchmark/histories/SLSQP/HS043/SLSQP.3.json",
+            "benchmarks/results/gemseo_benchmark/histories/SLSQP/HS043/SLSQP.4.json",
+            "benchmarks/results/gemseo_benchmark/histories/SLSQP/HS043/SLSQP.5.json"
+        ],
+        "HS048": [
+            "benchmarks/results/gemseo_benchmark/histories/SLSQP/HS048/SLSQP.1.json",
+            "benchmarks/results/gemseo_benchmark/histories/SLSQP/HS048/SLSQP.2.json",
+            "benchmarks/results/gemseo_benchmark/histories/SLSQP/HS048/SLSQP.3.json",
+            "benchmarks/results/gemseo_benchmark/histories/SLSQP/HS048/SLSQP.4.json",
+            "benchmarks/results/gemseo_benchmark/histories/SLSQP/HS048/SLSQP.5.json"
+        ],
+        "HS065": [
+            "benchmarks/results/gemseo_benchmark/histories/SLSQP/HS065/SLSQP.1.json",
+            "benchmarks/results/gemseo_benchmark/histories/SLSQP/HS065/SLSQP.2.json",
+            "benchmarks/results/gemseo_benchmark/histories/SLSQP/HS065/SLSQP.3.json",
+            "benchmarks/results/gemseo_benchmark/histories/SLSQP/HS065/SLSQP.4.json",
+            "benchmarks/results/gemseo_benchmark/histories/SLSQP/HS065/SLSQP.5.json"
+        ],
+        "HS071": [
+            "benchmarks/results/gemseo_benchmark/histories/SLSQP/HS071/SLSQP.1.json",
+            "benchmarks/results/gemseo_benchmark/histories/SLSQP/HS071/SLSQP.2.json",
+            "benchmarks/results/gemseo_benchmark/histories/SLSQP/HS071/SLSQP.3.json",
+            "benchmarks/results/gemseo_benchmark/histories/SLSQP/HS071/SLSQP.4.json",
+            "benchmarks/results/gemseo_benchmark/histories/SLSQP/HS071/SLSQP.5.json"
+        ],
+        "HS076": [
+            "benchmarks/results/gemseo_benchmark/histories/SLSQP/HS076/SLSQP.1.json",
+            "benchmarks/results/gemseo_benchmark/histories/SLSQP/HS076/SLSQP.2.json",
+            "benchmarks/results/gemseo_benchmark/histories/SLSQP/HS076/SLSQP.3.json",
+            "benchmarks/results/gemseo_benchmark/histories/SLSQP/HS076/SLSQP.4.json",
+            "benchmarks/results/gemseo_benchmark/histories/SLSQP/HS076/SLSQP.5.json"
+        ],
+        "Power2": [
+            "benchmarks/results/gemseo_benchmark/histories/SLSQP/Power2/SLSQP.1.json",
+            "benchmarks/results/gemseo_benchmark/histories/SLSQP/Power2/SLSQP.2.json",
+            "benchmarks/results/gemseo_benchmark/histories/SLSQP/Power2/SLSQP.3.json",
+            "benchmarks/results/gemseo_benchmark/histories/SLSQP/Power2/SLSQP.4.json",
+            "benchmarks/results/gemseo_benchmark/histories/SLSQP/Power2/SLSQP.5.json"
+        ]
+    },
+    "TRUST_CONSTR": {
+        "HS006": [
+            "benchmarks/results/gemseo_benchmark/histories/TRUST_CONSTR/HS006/TRUST_CONSTR.1.json",
+            "benchmarks/results/gemseo_benchmark/histories/TRUST_CONSTR/HS006/TRUST_CONSTR.2.json",
+            "benchmarks/results/gemseo_benchmark/histories/TRUST_CONSTR/HS006/TRUST_CONSTR.3.json",
+            "benchmarks/results/gemseo_benchmark/histories/TRUST_CONSTR/HS006/TRUST_CONSTR.4.json",
+            "benchmarks/results/gemseo_benchmark/histories/TRUST_CONSTR/HS006/TRUST_CONSTR.5.json"
+        ],
+        "HS007": [
+            "benchmarks/results/gemseo_benchmark/histories/TRUST_CONSTR/HS007/TRUST_CONSTR.1.json",
+            "benchmarks/results/gemseo_benchmark/histories/TRUST_CONSTR/HS007/TRUST_CONSTR.2.json",
+            "benchmarks/results/gemseo_benchmark/histories/TRUST_CONSTR/HS007/TRUST_CONSTR.3.json",
+            "benchmarks/results/gemseo_benchmark/histories/TRUST_CONSTR/HS007/TRUST_CONSTR.4.json",
+            "benchmarks/results/gemseo_benchmark/histories/TRUST_CONSTR/HS007/TRUST_CONSTR.5.json"
+        ],
+        "HS010": [
+            "benchmarks/results/gemseo_benchmark/histories/TRUST_CONSTR/HS010/TRUST_CONSTR.1.json",
+            "benchmarks/results/gemseo_benchmark/histories/TRUST_CONSTR/HS010/TRUST_CONSTR.2.json",
+            "benchmarks/results/gemseo_benchmark/histories/TRUST_CONSTR/HS010/TRUST_CONSTR.3.json",
+            "benchmarks/results/gemseo_benchmark/histories/TRUST_CONSTR/HS010/TRUST_CONSTR.4.json",
+            "benchmarks/results/gemseo_benchmark/histories/TRUST_CONSTR/HS010/TRUST_CONSTR.5.json"
+        ],
+        "HS011": [
+            "benchmarks/results/gemseo_benchmark/histories/TRUST_CONSTR/HS011/TRUST_CONSTR.1.json",
+            "benchmarks/results/gemseo_benchmark/histories/TRUST_CONSTR/HS011/TRUST_CONSTR.2.json",
+            "benchmarks/results/gemseo_benchmark/histories/TRUST_CONSTR/HS011/TRUST_CONSTR.3.json",
+            "benchmarks/results/gemseo_benchmark/histories/TRUST_CONSTR/HS011/TRUST_CONSTR.4.json",
+            "benchmarks/results/gemseo_benchmark/histories/TRUST_CONSTR/HS011/TRUST_CONSTR.5.json"
+        ],
+        "HS014": [
+            "benchmarks/results/gemseo_benchmark/histories/TRUST_CONSTR/HS014/TRUST_CONSTR.1.json",
+            "benchmarks/results/gemseo_benchmark/histories/TRUST_CONSTR/HS014/TRUST_CONSTR.2.json",
+            "benchmarks/results/gemseo_benchmark/histories/TRUST_CONSTR/HS014/TRUST_CONSTR.3.json",
+            "benchmarks/results/gemseo_benchmark/histories/TRUST_CONSTR/HS014/TRUST_CONSTR.4.json",
+            "benchmarks/results/gemseo_benchmark/histories/TRUST_CONSTR/HS014/TRUST_CONSTR.5.json"
+        ],
+        "HS021": [
+            "benchmarks/results/gemseo_benchmark/histories/TRUST_CONSTR/HS021/TRUST_CONSTR.1.json",
+            "benchmarks/results/gemseo_benchmark/histories/TRUST_CONSTR/HS021/TRUST_CONSTR.2.json",
+            "benchmarks/results/gemseo_benchmark/histories/TRUST_CONSTR/HS021/TRUST_CONSTR.3.json",
+            "benchmarks/results/gemseo_benchmark/histories/TRUST_CONSTR/HS021/TRUST_CONSTR.4.json",
+            "benchmarks/results/gemseo_benchmark/histories/TRUST_CONSTR/HS021/TRUST_CONSTR.5.json"
+        ],
+        "HS028": [
+            "benchmarks/results/gemseo_benchmark/histories/TRUST_CONSTR/HS028/TRUST_CONSTR.1.json",
+            "benchmarks/results/gemseo_benchmark/histories/TRUST_CONSTR/HS028/TRUST_CONSTR.2.json",
+            "benchmarks/results/gemseo_benchmark/histories/TRUST_CONSTR/HS028/TRUST_CONSTR.3.json",
+            "benchmarks/results/gemseo_benchmark/histories/TRUST_CONSTR/HS028/TRUST_CONSTR.4.json",
+            "benchmarks/results/gemseo_benchmark/histories/TRUST_CONSTR/HS028/TRUST_CONSTR.5.json"
+        ],
+        "HS035": [
+            "benchmarks/results/gemseo_benchmark/histories/TRUST_CONSTR/HS035/TRUST_CONSTR.1.json",
+            "benchmarks/results/gemseo_benchmark/histories/TRUST_CONSTR/HS035/TRUST_CONSTR.2.json",
+            "benchmarks/results/gemseo_benchmark/histories/TRUST_CONSTR/HS035/TRUST_CONSTR.3.json",
+            "benchmarks/results/gemseo_benchmark/histories/TRUST_CONSTR/HS035/TRUST_CONSTR.4.json",
+            "benchmarks/results/gemseo_benchmark/histories/TRUST_CONSTR/HS035/TRUST_CONSTR.5.json"
+        ],
+        "HS040": [
+            "benchmarks/results/gemseo_benchmark/histories/TRUST_CONSTR/HS040/TRUST_CONSTR.1.json",
+            "benchmarks/results/gemseo_benchmark/histories/TRUST_CONSTR/HS040/TRUST_CONSTR.2.json",
+            "benchmarks/results/gemseo_benchmark/histories/TRUST_CONSTR/HS040/TRUST_CONSTR.3.json",
+            "benchmarks/results/gemseo_benchmark/histories/TRUST_CONSTR/HS040/TRUST_CONSTR.4.json",
+            "benchmarks/results/gemseo_benchmark/histories/TRUST_CONSTR/HS040/TRUST_CONSTR.5.json"
+        ],
+        "HS043": [
+            "benchmarks/results/gemseo_benchmark/histories/TRUST_CONSTR/HS043/TRUST_CONSTR.1.json",
+            "benchmarks/results/gemseo_benchmark/histories/TRUST_CONSTR/HS043/TRUST_CONSTR.2.json",
+            "benchmarks/results/gemseo_benchmark/histories/TRUST_CONSTR/HS043/TRUST_CONSTR.3.json",
+            "benchmarks/results/gemseo_benchmark/histories/TRUST_CONSTR/HS043/TRUST_CONSTR.4.json",
+            "benchmarks/results/gemseo_benchmark/histories/TRUST_CONSTR/HS043/TRUST_CONSTR.5.json"
+        ],
+        "HS048": [
+            "benchmarks/results/gemseo_benchmark/histories/TRUST_CONSTR/HS048/TRUST_CONSTR.1.json",
+            "benchmarks/results/gemseo_benchmark/histories/TRUST_CONSTR/HS048/TRUST_CONSTR.2.json",
+            "benchmarks/results/gemseo_benchmark/histories/TRUST_CONSTR/HS048/TRUST_CONSTR.3.json",
+            "benchmarks/results/gemseo_benchmark/histories/TRUST_CONSTR/HS048/TRUST_CONSTR.4.json",
+            "benchmarks/results/gemseo_benchmark/histories/TRUST_CONSTR/HS048/TRUST_CONSTR.5.json"
+        ],
+        "HS065": [
+            "benchmarks/results/gemseo_benchmark/histories/TRUST_CONSTR/HS065/TRUST_CONSTR.1.json",
+            "benchmarks/results/gemseo_benchmark/histories/TRUST_CONSTR/HS065/TRUST_CONSTR.2.json",
+            "benchmarks/results/gemseo_benchmark/histories/TRUST_CONSTR/HS065/TRUST_CONSTR.3.json",
+            "benchmarks/results/gemseo_benchmark/histories/TRUST_CONSTR/HS065/TRUST_CONSTR.4.json",
+            "benchmarks/results/gemseo_benchmark/histories/TRUST_CONSTR/HS065/TRUST_CONSTR.5.json"
+        ],
+        "HS071": [
+            "benchmarks/results/gemseo_benchmark/histories/TRUST_CONSTR/HS071/TRUST_CONSTR.1.json",
+            "benchmarks/results/gemseo_benchmark/histories/TRUST_CONSTR/HS071/TRUST_CONSTR.2.json",
+            "benchmarks/results/gemseo_benchmark/histories/TRUST_CONSTR/HS071/TRUST_CONSTR.3.json",
+            "benchmarks/results/gemseo_benchmark/histories/TRUST_CONSTR/HS071/TRUST_CONSTR.4.json",
+            "benchmarks/results/gemseo_benchmark/histories/TRUST_CONSTR/HS071/TRUST_CONSTR.5.json"
+        ],
+        "HS076": [
+            "benchmarks/results/gemseo_benchmark/histories/TRUST_CONSTR/HS076/TRUST_CONSTR.1.json",
+            "benchmarks/results/gemseo_benchmark/histories/TRUST_CONSTR/HS076/TRUST_CONSTR.2.json",
+            "benchmarks/results/gemseo_benchmark/histories/TRUST_CONSTR/HS076/TRUST_CONSTR.3.json",
+            "benchmarks/results/gemseo_benchmark/histories/TRUST_CONSTR/HS076/TRUST_CONSTR.4.json",
+            "benchmarks/results/gemseo_benchmark/histories/TRUST_CONSTR/HS076/TRUST_CONSTR.5.json"
+        ],
+        "Power2": [
+            "benchmarks/results/gemseo_benchmark/histories/TRUST_CONSTR/Power2/TRUST_CONSTR.1.json",
+            "benchmarks/results/gemseo_benchmark/histories/TRUST_CONSTR/Power2/TRUST_CONSTR.2.json",
+            "benchmarks/results/gemseo_benchmark/histories/TRUST_CONSTR/Power2/TRUST_CONSTR.3.json",
+            "benchmarks/results/gemseo_benchmark/histories/TRUST_CONSTR/Power2/TRUST_CONSTR.4.json",
+            "benchmarks/results/gemseo_benchmark/histories/TRUST_CONSTR/Power2/TRUST_CONSTR.5.json"
+        ]
+    },
+    "UNO_FILTERSQP": {
+        "HS006": [
+            "benchmarks/results/gemseo_benchmark/histories/UNO_FILTERSQP/HS006/UNO_FILTERSQP.1.json",
+            "benchmarks/results/gemseo_benchmark/histories/UNO_FILTERSQP/HS006/UNO_FILTERSQP.2.json",
+            "benchmarks/results/gemseo_benchmark/histories/UNO_FILTERSQP/HS006/UNO_FILTERSQP.3.json",
+            "benchmarks/results/gemseo_benchmark/histories/UNO_FILTERSQP/HS006/UNO_FILTERSQP.4.json",
+            "benchmarks/results/gemseo_benchmark/histories/UNO_FILTERSQP/HS006/UNO_FILTERSQP.5.json"
+        ],
+        "HS007": [
+            "benchmarks/results/gemseo_benchmark/histories/UNO_FILTERSQP/HS007/UNO_FILTERSQP.1.json",
+            "benchmarks/results/gemseo_benchmark/histories/UNO_FILTERSQP/HS007/UNO_FILTERSQP.2.json",
+            "benchmarks/results/gemseo_benchmark/histories/UNO_FILTERSQP/HS007/UNO_FILTERSQP.3.json",
+            "benchmarks/results/gemseo_benchmark/histories/UNO_FILTERSQP/HS007/UNO_FILTERSQP.4.json",
+            "benchmarks/results/gemseo_benchmark/histories/UNO_FILTERSQP/HS007/UNO_FILTERSQP.5.json"
+        ],
+        "HS010": [
+            "benchmarks/results/gemseo_benchmark/histories/UNO_FILTERSQP/HS010/UNO_FILTERSQP.1.json",
+            "benchmarks/results/gemseo_benchmark/histories/UNO_FILTERSQP/HS010/UNO_FILTERSQP.2.json",
+            "benchmarks/results/gemseo_benchmark/histories/UNO_FILTERSQP/HS010/UNO_FILTERSQP.3.json",
+            "benchmarks/results/gemseo_benchmark/histories/UNO_FILTERSQP/HS010/UNO_FILTERSQP.4.json",
+            "benchmarks/results/gemseo_benchmark/histories/UNO_FILTERSQP/HS010/UNO_FILTERSQP.5.json"
+        ],
+        "HS011": [
+            "benchmarks/results/gemseo_benchmark/histories/UNO_FILTERSQP/HS011/UNO_FILTERSQP.1.json",
+            "benchmarks/results/gemseo_benchmark/histories/UNO_FILTERSQP/HS011/UNO_FILTERSQP.2.json",
+            "benchmarks/results/gemseo_benchmark/histories/UNO_FILTERSQP/HS011/UNO_FILTERSQP.3.json",
+            "benchmarks/results/gemseo_benchmark/histories/UNO_FILTERSQP/HS011/UNO_FILTERSQP.4.json",
+            "benchmarks/results/gemseo_benchmark/histories/UNO_FILTERSQP/HS011/UNO_FILTERSQP.5.json"
+        ],
+        "HS014": [
+            "benchmarks/results/gemseo_benchmark/histories/UNO_FILTERSQP/HS014/UNO_FILTERSQP.1.json",
+            "benchmarks/results/gemseo_benchmark/histories/UNO_FILTERSQP/HS014/UNO_FILTERSQP.2.json",
+            "benchmarks/results/gemseo_benchmark/histories/UNO_FILTERSQP/HS014/UNO_FILTERSQP.3.json",
+            "benchmarks/results/gemseo_benchmark/histories/UNO_FILTERSQP/HS014/UNO_FILTERSQP.4.json",
+            "benchmarks/results/gemseo_benchmark/histories/UNO_FILTERSQP/HS014/UNO_FILTERSQP.5.json"
+        ],
+        "HS021": [
+            "benchmarks/results/gemseo_benchmark/histories/UNO_FILTERSQP/HS021/UNO_FILTERSQP.1.json",
+            "benchmarks/results/gemseo_benchmark/histories/UNO_FILTERSQP/HS021/UNO_FILTERSQP.2.json",
+            "benchmarks/results/gemseo_benchmark/histories/UNO_FILTERSQP/HS021/UNO_FILTERSQP.3.json",
+            "benchmarks/results/gemseo_benchmark/histories/UNO_FILTERSQP/HS021/UNO_FILTERSQP.4.json",
+            "benchmarks/results/gemseo_benchmark/histories/UNO_FILTERSQP/HS021/UNO_FILTERSQP.5.json"
+        ],
+        "HS028": [
+            "benchmarks/results/gemseo_benchmark/histories/UNO_FILTERSQP/HS028/UNO_FILTERSQP.1.json",
+            "benchmarks/results/gemseo_benchmark/histories/UNO_FILTERSQP/HS028/UNO_FILTERSQP.2.json",
+            "benchmarks/results/gemseo_benchmark/histories/UNO_FILTERSQP/HS028/UNO_FILTERSQP.3.json",
+            "benchmarks/results/gemseo_benchmark/histories/UNO_FILTERSQP/HS028/UNO_FILTERSQP.4.json",
+            "benchmarks/results/gemseo_benchmark/histories/UNO_FILTERSQP/HS028/UNO_FILTERSQP.5.json"
+        ],
+        "HS035": [
+            "benchmarks/results/gemseo_benchmark/histories/UNO_FILTERSQP/HS035/UNO_FILTERSQP.1.json",
+            "benchmarks/results/gemseo_benchmark/histories/UNO_FILTERSQP/HS035/UNO_FILTERSQP.2.json",
+            "benchmarks/results/gemseo_benchmark/histories/UNO_FILTERSQP/HS035/UNO_FILTERSQP.3.json",
+            "benchmarks/results/gemseo_benchmark/histories/UNO_FILTERSQP/HS035/UNO_FILTERSQP.4.json",
+            "benchmarks/results/gemseo_benchmark/histories/UNO_FILTERSQP/HS035/UNO_FILTERSQP.5.json"
+        ],
+        "HS040": [
+            "benchmarks/results/gemseo_benchmark/histories/UNO_FILTERSQP/HS040/UNO_FILTERSQP.1.json",
+            "benchmarks/results/gemseo_benchmark/histories/UNO_FILTERSQP/HS040/UNO_FILTERSQP.2.json",
+            "benchmarks/results/gemseo_benchmark/histories/UNO_FILTERSQP/HS040/UNO_FILTERSQP.3.json",
+            "benchmarks/results/gemseo_benchmark/histories/UNO_FILTERSQP/HS040/UNO_FILTERSQP.4.json",
+            "benchmarks/results/gemseo_benchmark/histories/UNO_FILTERSQP/HS040/UNO_FILTERSQP.5.json"
+        ],
+        "HS043": [
+            "benchmarks/results/gemseo_benchmark/histories/UNO_FILTERSQP/HS043/UNO_FILTERSQP.1.json",
+            "benchmarks/results/gemseo_benchmark/histories/UNO_FILTERSQP/HS043/UNO_FILTERSQP.2.json",
+            "benchmarks/results/gemseo_benchmark/histories/UNO_FILTERSQP/HS043/UNO_FILTERSQP.3.json",
+            "benchmarks/results/gemseo_benchmark/histories/UNO_FILTERSQP/HS043/UNO_FILTERSQP.4.json",
+            "benchmarks/results/gemseo_benchmark/histories/UNO_FILTERSQP/HS043/UNO_FILTERSQP.5.json"
+        ],
+        "HS048": [
+            "benchmarks/results/gemseo_benchmark/histories/UNO_FILTERSQP/HS048/UNO_FILTERSQP.1.json",
+            "benchmarks/results/gemseo_benchmark/histories/UNO_FILTERSQP/HS048/UNO_FILTERSQP.2.json",
+            "benchmarks/results/gemseo_benchmark/histories/UNO_FILTERSQP/HS048/UNO_FILTERSQP.3.json",
+            "benchmarks/results/gemseo_benchmark/histories/UNO_FILTERSQP/HS048/UNO_FILTERSQP.4.json",
+            "benchmarks/results/gemseo_benchmark/histories/UNO_FILTERSQP/HS048/UNO_FILTERSQP.5.json"
+        ],
+        "HS065": [
+            "benchmarks/results/gemseo_benchmark/histories/UNO_FILTERSQP/HS065/UNO_FILTERSQP.1.json",
+            "benchmarks/results/gemseo_benchmark/histories/UNO_FILTERSQP/HS065/UNO_FILTERSQP.2.json",
+            "benchmarks/results/gemseo_benchmark/histories/UNO_FILTERSQP/HS065/UNO_FILTERSQP.3.json",
+            "benchmarks/results/gemseo_benchmark/histories/UNO_FILTERSQP/HS065/UNO_FILTERSQP.4.json",
+            "benchmarks/results/gemseo_benchmark/histories/UNO_FILTERSQP/HS065/UNO_FILTERSQP.5.json"
+        ],
+        "HS071": [
+            "benchmarks/results/gemseo_benchmark/histories/UNO_FILTERSQP/HS071/UNO_FILTERSQP.1.json",
+            "benchmarks/results/gemseo_benchmark/histories/UNO_FILTERSQP/HS071/UNO_FILTERSQP.2.json",
+            "benchmarks/results/gemseo_benchmark/histories/UNO_FILTERSQP/HS071/UNO_FILTERSQP.3.json",
+            "benchmarks/results/gemseo_benchmark/histories/UNO_FILTERSQP/HS071/UNO_FILTERSQP.4.json",
+            "benchmarks/results/gemseo_benchmark/histories/UNO_FILTERSQP/HS071/UNO_FILTERSQP.5.json"
+        ],
+        "HS076": [
+            "benchmarks/results/gemseo_benchmark/histories/UNO_FILTERSQP/HS076/UNO_FILTERSQP.1.json",
+            "benchmarks/results/gemseo_benchmark/histories/UNO_FILTERSQP/HS076/UNO_FILTERSQP.2.json",
+            "benchmarks/results/gemseo_benchmark/histories/UNO_FILTERSQP/HS076/UNO_FILTERSQP.3.json",
+            "benchmarks/results/gemseo_benchmark/histories/UNO_FILTERSQP/HS076/UNO_FILTERSQP.4.json",
+            "benchmarks/results/gemseo_benchmark/histories/UNO_FILTERSQP/HS076/UNO_FILTERSQP.5.json"
+        ],
+        "Power2": [
+            "benchmarks/results/gemseo_benchmark/histories/UNO_FILTERSQP/Power2/UNO_FILTERSQP.1.json",
+            "benchmarks/results/gemseo_benchmark/histories/UNO_FILTERSQP/Power2/UNO_FILTERSQP.2.json",
+            "benchmarks/results/gemseo_benchmark/histories/UNO_FILTERSQP/Power2/UNO_FILTERSQP.3.json",
+            "benchmarks/results/gemseo_benchmark/histories/UNO_FILTERSQP/Power2/UNO_FILTERSQP.4.json",
+            "benchmarks/results/gemseo_benchmark/histories/UNO_FILTERSQP/Power2/UNO_FILTERSQP.5.json"
+        ]
+    },
+    "UNO_IPM": {
+        "HS006": [
+            "benchmarks/results/gemseo_benchmark/histories/UNO_IPM/HS006/UNO_IPM.1.json",
+            "benchmarks/results/gemseo_benchmark/histories/UNO_IPM/HS006/UNO_IPM.2.json",
+            "benchmarks/results/gemseo_benchmark/histories/UNO_IPM/HS006/UNO_IPM.3.json",
+            "benchmarks/results/gemseo_benchmark/histories/UNO_IPM/HS006/UNO_IPM.4.json",
+            "benchmarks/results/gemseo_benchmark/histories/UNO_IPM/HS006/UNO_IPM.5.json"
+        ],
+        "HS007": [
+            "benchmarks/results/gemseo_benchmark/histories/UNO_IPM/HS007/UNO_IPM.1.json",
+            "benchmarks/results/gemseo_benchmark/histories/UNO_IPM/HS007/UNO_IPM.2.json",
+            "benchmarks/results/gemseo_benchmark/histories/UNO_IPM/HS007/UNO_IPM.3.json",
+            "benchmarks/results/gemseo_benchmark/histories/UNO_IPM/HS007/UNO_IPM.4.json",
+            "benchmarks/results/gemseo_benchmark/histories/UNO_IPM/HS007/UNO_IPM.5.json"
+        ],
+        "HS010": [
+            "benchmarks/results/gemseo_benchmark/histories/UNO_IPM/HS010/UNO_IPM.1.json",
+            "benchmarks/results/gemseo_benchmark/histories/UNO_IPM/HS010/UNO_IPM.2.json",
+            "benchmarks/results/gemseo_benchmark/histories/UNO_IPM/HS010/UNO_IPM.3.json",
+            "benchmarks/results/gemseo_benchmark/histories/UNO_IPM/HS010/UNO_IPM.4.json",
+            "benchmarks/results/gemseo_benchmark/histories/UNO_IPM/HS010/UNO_IPM.5.json"
+        ],
+        "HS011": [
+            "benchmarks/results/gemseo_benchmark/histories/UNO_IPM/HS011/UNO_IPM.1.json",
+            "benchmarks/results/gemseo_benchmark/histories/UNO_IPM/HS011/UNO_IPM.2.json",
+            "benchmarks/results/gemseo_benchmark/histories/UNO_IPM/HS011/UNO_IPM.3.json",
+            "benchmarks/results/gemseo_benchmark/histories/UNO_IPM/HS011/UNO_IPM.4.json",
+            "benchmarks/results/gemseo_benchmark/histories/UNO_IPM/HS011/UNO_IPM.5.json"
+        ],
+        "HS014": [
+            "benchmarks/results/gemseo_benchmark/histories/UNO_IPM/HS014/UNO_IPM.1.json",
+            "benchmarks/results/gemseo_benchmark/histories/UNO_IPM/HS014/UNO_IPM.2.json",
+            "benchmarks/results/gemseo_benchmark/histories/UNO_IPM/HS014/UNO_IPM.3.json",
+            "benchmarks/results/gemseo_benchmark/histories/UNO_IPM/HS014/UNO_IPM.4.json",
+            "benchmarks/results/gemseo_benchmark/histories/UNO_IPM/HS014/UNO_IPM.5.json"
+        ],
+        "HS021": [
+            "benchmarks/results/gemseo_benchmark/histories/UNO_IPM/HS021/UNO_IPM.1.json",
+            "benchmarks/results/gemseo_benchmark/histories/UNO_IPM/HS021/UNO_IPM.2.json",
+            "benchmarks/results/gemseo_benchmark/histories/UNO_IPM/HS021/UNO_IPM.3.json",
+            "benchmarks/results/gemseo_benchmark/histories/UNO_IPM/HS021/UNO_IPM.4.json",
+            "benchmarks/results/gemseo_benchmark/histories/UNO_IPM/HS021/UNO_IPM.5.json"
+        ],
+        "HS028": [
+            "benchmarks/results/gemseo_benchmark/histories/UNO_IPM/HS028/UNO_IPM.1.json",
+            "benchmarks/results/gemseo_benchmark/histories/UNO_IPM/HS028/UNO_IPM.2.json",
+            "benchmarks/results/gemseo_benchmark/histories/UNO_IPM/HS028/UNO_IPM.3.json",
+            "benchmarks/results/gemseo_benchmark/histories/UNO_IPM/HS028/UNO_IPM.4.json",
+            "benchmarks/results/gemseo_benchmark/histories/UNO_IPM/HS028/UNO_IPM.5.json"
+        ],
+        "HS035": [
+            "benchmarks/results/gemseo_benchmark/histories/UNO_IPM/HS035/UNO_IPM.1.json",
+            "benchmarks/results/gemseo_benchmark/histories/UNO_IPM/HS035/UNO_IPM.2.json",
+            "benchmarks/results/gemseo_benchmark/histories/UNO_IPM/HS035/UNO_IPM.3.json",
+            "benchmarks/results/gemseo_benchmark/histories/UNO_IPM/HS035/UNO_IPM.4.json",
+            "benchmarks/results/gemseo_benchmark/histories/UNO_IPM/HS035/UNO_IPM.5.json"
+        ],
+        "HS040": [
+            "benchmarks/results/gemseo_benchmark/histories/UNO_IPM/HS040/UNO_IPM.1.json",
+            "benchmarks/results/gemseo_benchmark/histories/UNO_IPM/HS040/UNO_IPM.2.json",
+            "benchmarks/results/gemseo_benchmark/histories/UNO_IPM/HS040/UNO_IPM.3.json",
+            "benchmarks/results/gemseo_benchmark/histories/UNO_IPM/HS040/UNO_IPM.4.json",
+            "benchmarks/results/gemseo_benchmark/histories/UNO_IPM/HS040/UNO_IPM.5.json"
+        ],
+        "HS043": [
+            "benchmarks/results/gemseo_benchmark/histories/UNO_IPM/HS043/UNO_IPM.1.json",
+            "benchmarks/results/gemseo_benchmark/histories/UNO_IPM/HS043/UNO_IPM.2.json",
+            "benchmarks/results/gemseo_benchmark/histories/UNO_IPM/HS043/UNO_IPM.3.json",
+            "benchmarks/results/gemseo_benchmark/histories/UNO_IPM/HS043/UNO_IPM.4.json",
+            "benchmarks/results/gemseo_benchmark/histories/UNO_IPM/HS043/UNO_IPM.5.json"
+        ],
+        "HS048": [
+            "benchmarks/results/gemseo_benchmark/histories/UNO_IPM/HS048/UNO_IPM.1.json",
+            "benchmarks/results/gemseo_benchmark/histories/UNO_IPM/HS048/UNO_IPM.2.json",
+            "benchmarks/results/gemseo_benchmark/histories/UNO_IPM/HS048/UNO_IPM.3.json",
+            "benchmarks/results/gemseo_benchmark/histories/UNO_IPM/HS048/UNO_IPM.4.json",
+            "benchmarks/results/gemseo_benchmark/histories/UNO_IPM/HS048/UNO_IPM.5.json"
+        ],
+        "HS065": [
+            "benchmarks/results/gemseo_benchmark/histories/UNO_IPM/HS065/UNO_IPM.1.json",
+            "benchmarks/results/gemseo_benchmark/histories/UNO_IPM/HS065/UNO_IPM.2.json",
+            "benchmarks/results/gemseo_benchmark/histories/UNO_IPM/HS065/UNO_IPM.3.json",
+            "benchmarks/results/gemseo_benchmark/histories/UNO_IPM/HS065/UNO_IPM.4.json",
+            "benchmarks/results/gemseo_benchmark/histories/UNO_IPM/HS065/UNO_IPM.5.json"
+        ],
+        "HS071": [
+            "benchmarks/results/gemseo_benchmark/histories/UNO_IPM/HS071/UNO_IPM.1.json",
+            "benchmarks/results/gemseo_benchmark/histories/UNO_IPM/HS071/UNO_IPM.2.json",
+            "benchmarks/results/gemseo_benchmark/histories/UNO_IPM/HS071/UNO_IPM.3.json",
+            "benchmarks/results/gemseo_benchmark/histories/UNO_IPM/HS071/UNO_IPM.4.json",
+            "benchmarks/results/gemseo_benchmark/histories/UNO_IPM/HS071/UNO_IPM.5.json"
+        ],
+        "HS076": [
+            "benchmarks/results/gemseo_benchmark/histories/UNO_IPM/HS076/UNO_IPM.1.json",
+            "benchmarks/results/gemseo_benchmark/histories/UNO_IPM/HS076/UNO_IPM.2.json",
+            "benchmarks/results/gemseo_benchmark/histories/UNO_IPM/HS076/UNO_IPM.3.json",
+            "benchmarks/results/gemseo_benchmark/histories/UNO_IPM/HS076/UNO_IPM.4.json",
+            "benchmarks/results/gemseo_benchmark/histories/UNO_IPM/HS076/UNO_IPM.5.json"
+        ],
+        "Power2": [
+            "benchmarks/results/gemseo_benchmark/histories/UNO_IPM/Power2/UNO_IPM.1.json",
+            "benchmarks/results/gemseo_benchmark/histories/UNO_IPM/Power2/UNO_IPM.2.json",
+            "benchmarks/results/gemseo_benchmark/histories/UNO_IPM/Power2/UNO_IPM.3.json",
+            "benchmarks/results/gemseo_benchmark/histories/UNO_IPM/Power2/UNO_IPM.4.json",
+            "benchmarks/results/gemseo_benchmark/histories/UNO_IPM/Power2/UNO_IPM.5.json"
+        ]
+    }
+}

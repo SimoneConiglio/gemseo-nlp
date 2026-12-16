@@ -1,0 +1,70 @@
+{
+  "problem": "HS076",
+  "number_of_variables": 4,
+  "objective_name": "f",
+  "constraints_names": [
+    "l[0]",
+    "l[1]",
+    "l[2]"
+  ],
+  "algorithm_configuration": {
+    "configuration_name": "NLOPT_SLSQP",
+    "algorithm_settings_class": "gemseo.algos.opt.nlopt.settings.nlopt_slsqp_settings.NLOPT_SLSQP_Settings",
+    "algorithm_settings": {
+      "max_iter": 1000,
+      "stop_crit_n_x": 3
+    }
+  },
+  "execution_time": 0.00416928899994673,
+  "history_items": [
+    {
+      "performance measure": -0.3587546509535442,
+      "infeasibility measure": 0.0,
+      "number of unsatisfied constraints": 0,
+      "elapsed time": 0.000976,
+      "number of discipline executions": 0
+    },
+    {
+      "performance measure": -4.43001730469231,
+      "infeasibility measure": 0.0,
+      "number of unsatisfied constraints": 0,
+      "elapsed time": 0.001436,
+      "number of discipline executions": 0
+    },
+    {
+      "performance measure": -4.599908684750088,
+      "infeasibility measure": 0.0,
+      "number of unsatisfied constraints": 0,
+      "elapsed time": 0.001738,
+      "number of discipline executions": 0
+    },
+    {
+      "performance measure": -4.681690134116195,
+      "infeasibility measure": 0.0,
+      "number of unsatisfied constraints": 0,
+      "elapsed time": 0.002221,
+      "number of discipline executions": 0
+    },
+    {
+      "performance measure": -4.681818120078495,
+      "infeasibility measure": 0.0,
+      "number of unsatisfied constraints": 0,
+      "elapsed time": 0.002617,
+      "number of discipline executions": 0
+    },
+    {
+      "performance measure": -4.681818181812368,
+      "infeasibility measure": 0.0,
+      "number of unsatisfied constraints": 0,
+      "elapsed time": 0.003041,
+      "number of discipline executions": 0
+    },
+    {
+      "performance measure": -4.68181818181818,
+      "infeasibility measure": 0.0,
+      "number of unsatisfied constraints": 0,
+      "elapsed time": 0.003436,
+      "number of discipline executions": 0
+    }
+  ]
+}

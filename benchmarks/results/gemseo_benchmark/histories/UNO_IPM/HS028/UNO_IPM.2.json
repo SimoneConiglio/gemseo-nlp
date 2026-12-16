@@ -1,0 +1,67 @@
+{
+  "problem": "HS028",
+  "number_of_variables": 3,
+  "objective_name": "f",
+  "constraints_names": [
+    "l"
+  ],
+  "algorithm_configuration": {
+    "configuration_name": "UNO_IPM",
+    "algorithm_settings_class": "gemseo_nlp.settings.uno.UNO_IPM_Settings",
+    "algorithm_settings": {
+      "max_iter": 1000
+    }
+  },
+  "execution_time": 0.006139179999991029,
+  "history_items": [
+    {
+      "performance measure": 10.65281706113406,
+      "infeasibility measure": 2.1174604149381717,
+      "number of unsatisfied constraints": 1,
+      "elapsed time": 0.00193,
+      "number of discipline executions": 0
+    },
+    {
+      "performance measure": 32.91519546758976,
+      "infeasibility measure": 0.0,
+      "number of unsatisfied constraints": 0,
+      "elapsed time": 0.003234,
+      "number of discipline executions": 0
+    },
+    {
+      "performance measure": 1.5590035516888987,
+      "infeasibility measure": 0.0,
+      "number of unsatisfied constraints": 0,
+      "elapsed time": 0.003518,
+      "number of discipline executions": 0
+    },
+    {
+      "performance measure": 1.104447443922078,
+      "infeasibility measure": 0.0,
+      "number of unsatisfied constraints": 0,
+      "elapsed time": 0.004009,
+      "number of discipline executions": 0
+    },
+    {
+      "performance measure": 3.918111117386123e-08,
+      "infeasibility measure": 0.0,
+      "number of unsatisfied constraints": 0,
+      "elapsed time": 0.004541,
+      "number of discipline executions": 0
+    },
+    {
+      "performance measure": 1.560651916387947e-14,
+      "infeasibility measure": 0.0,
+      "number of unsatisfied constraints": 0,
+      "elapsed time": 0.004993,
+      "number of discipline executions": 0
+    },
+    {
+      "performance measure": 8.677837606672306e-22,
+      "infeasibility measure": 0.0,
+      "number of unsatisfied constraints": 0,
+      "elapsed time": 0.005454,
+      "number of discipline executions": 0
+    }
+  ]
+}

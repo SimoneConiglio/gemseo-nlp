@@ -1,0 +1,24 @@
+n=  100 SLSQP          evals= 30 time=   0.20s per-eval=      6.7 ms 
+n=  100 IPOPT_LM       evals= 30 time=   0.22s per-eval=      7.2 ms 
+n=  100 UNO_FILTERSQP  evals= 26 time=   0.21s per-eval=      8.2 ms 
+n=  100 UNO_IPM        evals= 30 time=   0.16s per-eval=      5.3 ms 
+n=  100 TRUST_CONSTR   evals= 30 time=   0.32s per-eval=     10.6 ms 
+n=  100 AL1+L-BFGS-B   evals= 32 time=   0.16s per-eval=      4.9 ms 
+n=  300 SLSQP          evals= 30 time=   0.89s per-eval=     29.8 ms 
+n=  300 IPOPT_LM       evals= 30 time=   0.25s per-eval=      8.4 ms 
+n=  300 UNO_FILTERSQP  evals= 30 time=   0.53s per-eval=     17.5 ms 
+n=  300 UNO_IPM        evals= 30 time=   0.26s per-eval=      8.7 ms 
+n=  300 TRUST_CONSTR   evals= 30 time=   0.62s per-eval=     20.6 ms 
+n=  300 AL1+L-BFGS-B   evals= 32 time=   0.16s per-eval=      5.1 ms 
+n= 1000 SLSQP          evals= 30 time=  33.98s per-eval=   1132.7 ms 
+n= 1000 IPOPT_LM       evals= 30 time=   0.44s per-eval=     14.6 ms 
+n= 1000 UNO_FILTERSQP  evals= 30 time=   8.60s per-eval=    286.6 ms 
+n= 1000 UNO_IPM        evals= 30 time=   0.38s per-eval=     12.6 ms 
+n= 1000 TRUST_CONSTR   evals= 30 time=   2.07s per-eval=     69.1 ms 
+n= 1000 AL1+L-BFGS-B   evals= 32 time=   0.28s per-eval=      8.7 ms 
+n= 3000 SLSQP          evals=  1 time= 143.83s per-eval= 143827.1 ms timeout
+n= 3000 IPOPT_LM       evals= 30 time=   1.80s per-eval=     60.0 ms 
+n= 3000 UNO_FILTERSQP  evals=  0 time= 151.13s per-eval= 151133.0 ms timeout (killed)
+n= 3000 UNO_IPM        evals= 30 time=   1.55s per-eval=     51.5 ms 
+n= 3000 TRUST_CONSTR   evals= 30 time=  18.27s per-eval=    608.9 ms 
+n= 3000 AL1+L-BFGS-B   evals= 32 time=   1.05s per-eval=     32.8 ms 

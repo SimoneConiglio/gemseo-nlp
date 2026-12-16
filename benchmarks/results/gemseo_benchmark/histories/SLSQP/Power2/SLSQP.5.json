@@ -1,0 +1,69 @@
+{
+  "problem": "Power2",
+  "number_of_variables": 3,
+  "objective_name": "f",
+  "constraints_names": [
+    "ineq1",
+    "ineq2",
+    "eq"
+  ],
+  "algorithm_configuration": {
+    "configuration_name": "SLSQP",
+    "algorithm_settings_class": "gemseo.algos.opt.scipy_local.settings.slsqp.SLSQP_Settings",
+    "algorithm_settings": {
+      "max_iter": 1000
+    }
+  },
+  "execution_time": 0.006484239999963393,
+  "history_items": [
+    {
+      "performance measure": 1.0556252501125503,
+      "infeasibility measure": 0.6116346359763908,
+      "number of unsatisfied constraints": 3,
+      "elapsed time": 0.001047,
+      "number of discipline executions": 0
+    },
+    {
+      "performance measure": 2.314101017227581,
+      "infeasibility measure": 0.01117697629966803,
+      "number of unsatisfied constraints": 2,
+      "elapsed time": 0.002205,
+      "number of discipline executions": 0
+    },
+    {
+      "performance measure": 2.1998674881104634,
+      "infeasibility measure": 1.0858977680385923e-05,
+      "number of unsatisfied constraints": 1,
+      "elapsed time": 0.002782,
+      "number of discipline executions": 0
+    },
+    {
+      "performance measure": 2.1921119854670166,
+      "infeasibility measure": 9.047906373216836e-12,
+      "number of unsatisfied constraints": 1,
+      "elapsed time": 0.003417,
+      "number of discipline executions": 0
+    },
+    {
+      "performance measure": 2.192090801942646,
+      "infeasibility measure": 0.0,
+      "number of unsatisfied constraints": 0,
+      "elapsed time": 0.004134,
+      "number of discipline executions": 0
+    },
+    {
+      "performance measure": 2.1920908016810294,
+      "infeasibility measure": 0.0,
+      "number of unsatisfied constraints": 0,
+      "elapsed time": 0.004945,
+      "number of discipline executions": 0
+    },
+    {
+      "performance measure": 2.1920908016809943,
+      "infeasibility measure": 0.0,
+      "number of unsatisfied constraints": 0,
+      "elapsed time": 0.00566,
+      "number of discipline executions": 0
+    }
+  ]
+}

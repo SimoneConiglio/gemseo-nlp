@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gemseo-nlp"
+version = "0.1.0.dev0"
+description = "Scalable gradient-based NLP solvers (IPOPT, Uno, trust-constr) for GEMSEO, with explicit linear-constraint handling."
+requires-python = ">=3.10,<3.14"
+license = "LGPL-3.0-or-later"
+license-files = ["LICENSE.txt"]
+readme = "README.md"
+authors = [{ name = "Simone Coniglio" }]
+keywords = ["gemseo", "optimization", "nlp", "ipopt", "uno", "mdo"]
+dependencies = ["gemseo>=6.3,<7", "numpy", "scipy", "pydantic"]
+
+[project.optional-dependencies]
+ipopt = ["cyipopt>=1.4"]
+uno = ["unopy>=0.4"]
+test = ["pytest"]
+
+[project.urls]
+Source = "https://github.com/SimoneConiglio/gemseo-nlp"
+
+[project.entry-points.gemseo_plugins]
+gemseo-nlp = "gemseo_nlp"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+filterwarnings = ["ignore::DeprecationWarning"]

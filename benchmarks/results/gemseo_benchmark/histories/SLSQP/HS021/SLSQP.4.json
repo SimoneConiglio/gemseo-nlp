@@ -1,0 +1,67 @@
+{
+  "problem": "HS021",
+  "number_of_variables": 2,
+  "objective_name": "f",
+  "constraints_names": [
+    "l"
+  ],
+  "algorithm_configuration": {
+    "configuration_name": "SLSQP",
+    "algorithm_settings_class": "gemseo.algos.opt.scipy_local.settings.slsqp.SLSQP_Settings",
+    "algorithm_settings": {
+      "max_iter": 1000
+    }
+  },
+  "execution_time": 0.004473609000115175,
+  "history_items": [
+    {
+      "performance measure": -98.41421955765635,
+      "infeasibility measure": 0.0,
+      "number of unsatisfied constraints": 0,
+      "elapsed time": 0.001101,
+      "number of discipline executions": 0
+    },
+    {
+      "performance measure": 2400.3599986901863,
+      "infeasibility measure": 0.0,
+      "number of unsatisfied constraints": 0,
+      "elapsed time": 0.001822,
+      "number of discipline executions": 0
+    },
+    {
+      "performance measure": -84.87996555989966,
+      "infeasibility measure": 0.0,
+      "number of unsatisfied constraints": 0,
+      "elapsed time": 0.002047,
+      "number of discipline executions": 0
+    },
+    {
+      "performance measure": -99.956026480047,
+      "infeasibility measure": 0.0,
+      "number of unsatisfied constraints": 0,
+      "elapsed time": 0.002409,
+      "number of discipline executions": 0
+    },
+    {
+      "performance measure": -99.95999999450109,
+      "infeasibility measure": 0.0,
+      "number of unsatisfied constraints": 0,
+      "elapsed time": 0.002909,
+      "number of discipline executions": 0
+    },
+    {
+      "performance measure": -99.9599999921692,
+      "infeasibility measure": 0.0,
+      "number of unsatisfied constraints": 0,
+      "elapsed time": 0.003371,
+      "number of discipline executions": 0
+    },
+    {
+      "performance measure": -99.96,
+      "infeasibility measure": 0.0,
+      "number of unsatisfied constraints": 0,
+      "elapsed time": 0.003708,
+      "number of discipline executions": 0
+    }
+  ]
+}

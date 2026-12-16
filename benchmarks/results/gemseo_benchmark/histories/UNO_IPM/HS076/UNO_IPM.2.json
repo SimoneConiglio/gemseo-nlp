@@ -1,0 +1,118 @@
+{
+  "problem": "HS076",
+  "number_of_variables": 4,
+  "objective_name": "f",
+  "constraints_names": [
+    "l[0]",
+    "l[1]",
+    "l[2]"
+  ],
+  "algorithm_configuration": {
+    "configuration_name": "UNO_IPM",
+    "algorithm_settings_class": "gemseo_nlp.settings.uno.UNO_IPM_Settings",
+    "algorithm_settings": {
+      "max_iter": 1000
+    }
+  },
+  "execution_time": 0.010420274999887624,
+  "history_items": [
+    {
+      "performance measure": -0.5052466218646983,
+      "infeasibility measure": 0.537936030018952,
+      "number of unsatisfied constraints": 1,
+      "elapsed time": 0.001153,
+      "number of discipline executions": 0
+    },
+    {
+      "performance measure": -0.5984223307868608,
+      "infeasibility measure": 0.0,
+      "number of unsatisfied constraints": 0,
+      "elapsed time": 0.002795,
+      "number of discipline executions": 0
+    },
+    {
+      "performance measure": -3.9350554718828477,
+      "infeasibility measure": 0.0,
+      "number of unsatisfied constraints": 0,
+      "elapsed time": 0.003141,
+      "number of discipline executions": 0
+    },
+    {
+      "performance measure": -4.379532874136307,
+      "infeasibility measure": 0.0,
+      "number of unsatisfied constraints": 0,
+      "elapsed time": 0.003732,
+      "number of discipline executions": 0
+    },
+    {
+      "performance measure": -4.6396411382397895,
+      "infeasibility measure": 0.0,
+      "number of unsatisfied constraints": 0,
+      "elapsed time": 0.004353,
+      "number of discipline executions": 0
+    },
+    {
+      "performance measure": -4.674623515153847,
+      "infeasibility measure": 0.0,
+      "number of unsatisfied constraints": 0,
+      "elapsed time": 0.004939,
+      "number of discipline executions": 0
+    },
+    {
+      "performance measure": -4.681455533946595,
+      "infeasibility measure": 0.0,
+      "number of unsatisfied constraints": 0,
+      "elapsed time": 0.0055,
+      "number of discipline executions": 0
+    },
+    {
+      "performance measure": -4.681517323550242,
+      "infeasibility measure": 0.0,
+      "number of unsatisfied constraints": 0,
+      "elapsed time": 0.0061,
+      "number of discipline executions": 0
+    },
+    {
+      "performance measure": -4.6818143287077,
+      "infeasibility measure": 0.0,
+      "number of unsatisfied constraints": 0,
+      "elapsed time": 0.00669,
+      "number of discipline executions": 0
+    },
+    {
+      "performance measure": -4.681814513763582,
+      "infeasibility measure": 0.0,
+      "number of unsatisfied constraints": 0,
+      "elapsed time": 0.00722,
+      "number of discipline executions": 0
+    },
+    {
+      "performance measure": -4.681818187732693,
+      "infeasibility measure": 0.0,
+      "number of unsatisfied constraints": 0,
+      "elapsed time": 0.007815,
+      "number of discipline executions": 0
+    },
+    {
+      "performance measure": -4.681818183856901,
+      "infeasibility measure": 0.0,
+      "number of unsatisfied constraints": 0,
+      "elapsed time": 0.008385,
+      "number of discipline executions": 0
+    },
+    {
+      "performance measure": -4.681818183857732,
+      "infeasibility measure": 0.0,
+      "number of unsatisfied constraints": 0,
+      "elapsed time": 0.008907,
+      "number of discipline executions": 0
+    },
+    {
+      "performance measure": -4.681818185759926,
+      "infeasibility measure": 0.0,
+      "number of unsatisfied constraints": 0,
+      "elapsed time": 0.009451,
+      "number of discipline executions": 0
+    }
+  ]
+}

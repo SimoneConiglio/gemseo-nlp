@@ -1,0 +1,68 @@
+{
+  "problem": "HS014",
+  "number_of_variables": 2,
+  "objective_name": "f",
+  "constraints_names": [
+    "l",
+    "c"
+  ],
+  "algorithm_configuration": {
+    "configuration_name": "TRUST_CONSTR",
+    "algorithm_settings_class": "gemseo_nlp.settings.trust_constr.TRUST_CONSTR_Settings",
+    "algorithm_settings": {
+      "max_iter": 1000
+    }
+  },
+  "execution_time": 0.03259394399992743,
+  "history_items": [
+    {
+      "performance measure": 1.0,
+      "infeasibility measure": 16.999198010001,
+      "number of unsatisfied constraints": 2,
+      "elapsed time": 0.001195,
+      "number of discipline executions": 0
+    },
+    {
+      "performance measure": 0.08757908832739628,
+      "infeasibility measure": 1.579934938463034,
+      "number of unsatisfied constraints": 2,
+      "elapsed time": 0.005264,
+      "number of discipline executions": 0
+    },
+    {
+      "performance measure": 0.6205713287828138,
+      "infeasibility measure": 0.27078595719572995,
+      "number of unsatisfied constraints": 2,
+      "elapsed time": 0.008118,
+      "number of discipline executions": 0
+    },
+    {
+      "performance measure": 1.3274832464344153,
+      "infeasibility measure": 0.0013333360705920676,
+      "number of unsatisfied constraints": 1,
+      "elapsed time": 0.011189,
+      "number of discipline executions": 0
+    },
+    {
+      "performance measure": 1.411430755611517,
+      "infeasibility measure": 0.0,
+      "number of unsatisfied constraints": 0,
+      "elapsed time": 0.017496,
+      "number of discipline executions": 0
+    },
+    {
+      "performance measure": 1.397579136309786,
+      "infeasibility measure": 0.0,
+      "number of unsatisfied constraints": 0,
+      "elapsed time": 0.023178,
+      "number of discipline executions": 0
+    },
+    {
+      "performance measure": 1.3942710813951251,
+      "infeasibility measure": 0.0,
+      "number of unsatisfied constraints": 0,
+      "elapsed time": 0.028998,
+      "number of discipline executions": 0
+    }
+  ]
+}

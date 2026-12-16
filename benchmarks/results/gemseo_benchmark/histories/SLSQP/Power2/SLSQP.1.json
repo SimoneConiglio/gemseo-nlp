@@ -1,0 +1,69 @@
+{
+  "problem": "Power2",
+  "number_of_variables": 3,
+  "objective_name": "f",
+  "constraints_names": [
+    "ineq1",
+    "ineq2",
+    "eq"
+  ],
+  "algorithm_configuration": {
+    "configuration_name": "SLSQP",
+    "algorithm_settings_class": "gemseo.algos.opt.scipy_local.settings.slsqp.SLSQP_Settings",
+    "algorithm_settings": {
+      "max_iter": 1000
+    }
+  },
+  "execution_time": 0.005944085000010091,
+  "history_items": [
+    {
+      "performance measure": 3.0,
+      "infeasibility measure": 0.009999800000999995,
+      "number of unsatisfied constraints": 1,
+      "elapsed time": 0.000912,
+      "number of discipline executions": 0
+    },
+    {
+      "performance measure": 2.3233333333331343,
+      "infeasibility measure": 1.0858977680385923e-05,
+      "number of unsatisfied constraints": 1,
+      "elapsed time": 0.001998,
+      "number of discipline executions": 0
+    },
+    {
+      "performance measure": 2.1979898032241487,
+      "infeasibility measure": 9.047906373216836e-12,
+      "number of unsatisfied constraints": 1,
+      "elapsed time": 0.002482,
+      "number of discipline executions": 0
+    },
+    {
+      "performance measure": 2.1921045234693937,
+      "infeasibility measure": 0.0,
+      "number of unsatisfied constraints": 0,
+      "elapsed time": 0.003047,
+      "number of discipline executions": 0
+    },
+    {
+      "performance measure": 2.1920908020687526,
+      "infeasibility measure": 0.0,
+      "number of unsatisfied constraints": 0,
+      "elapsed time": 0.003772,
+      "number of discipline executions": 0
+    },
+    {
+      "performance measure": 2.1920908016809992,
+      "infeasibility measure": 0.0,
+      "number of unsatisfied constraints": 0,
+      "elapsed time": 0.004437,
+      "number of discipline executions": 0
+    },
+    {
+      "performance measure": 2.1920908016810006,
+      "infeasibility measure": 0.0,
+      "number of unsatisfied constraints": 0,
+      "elapsed time": 0.00514,
+      "number of discipline executions": 0
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "problem": "HS021",
+  "number_of_variables": 2,
+  "objective_name": "f",
+  "constraints_names": [
+    "l"
+  ],
+  "algorithm_configuration": {
+    "configuration_name": "NLOPT_SLSQP",
+    "algorithm_settings_class": "gemseo.algos.opt.nlopt.settings.nlopt_slsqp_settings.NLOPT_SLSQP_Settings",
+    "algorithm_settings": {
+      "max_iter": 1000,
+      "stop_crit_n_x": 3
+    }
+  },
+  "execution_time": 0.013327279000122871,
+  "history_items": [
+    {
+      "performance measure": -97.74734019976803,
+      "infeasibility measure": 0.0,
+      "number of unsatisfied constraints": 0,
+      "elapsed time": 0.001055,
+      "number of discipline executions": 0
+    },
+    {
+      "performance measure": 2400.359991712024,
+      "infeasibility measure": 0.0,
+      "number of unsatisfied constraints": 0,
+      "elapsed time": 0.001577,
+      "number of discipline executions": 0
+    },
+    {
+      "performance measure": -86.5064093617068,
+      "infeasibility measure": 0.0,
+      "number of unsatisfied constraints": 0,
+      "elapsed time": 0.001809,
+      "number of discipline executions": 0
+    },
+    {
+      "performance measure": -99.94552652065941,
+      "infeasibility measure": 0.0,
+      "number of unsatisfied constraints": 0,
+      "elapsed time": 0.002204,
+      "number of discipline executions": 0
+    },
+    {
+      "performance measure": -99.95999994254063,
+      "infeasibility measure": 0.0,
+      "number of unsatisfied constraints": 0,
+      "elapsed time": 0.002639,
+      "number of discipline executions": 0
+    },
+    {
+      "performance measure": -99.95999999917771,
+      "infeasibility measure": 0.0,
+      "number of unsatisfied constraints": 0,
+      "elapsed time": 0.003062,
+      "number of discipline executions": 0
+    },
+    {
+      "performance measure": -99.96,
+      "infeasibility measure": 0.0,
+      "number of unsatisfied constraints": 0,
+      "elapsed time": 0.003478,
+      "number of discipline executions": 0
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "problem": "HS014",
+  "number_of_variables": 2,
+  "objective_name": "f",
+  "constraints_names": [
+    "l",
+    "c"
+  ],
+  "algorithm_configuration": {
+    "configuration_name": "IPOPT_LM",
+    "algorithm_settings_class": "gemseo_nlp.settings.ipopt.IPOPT_LM_Settings",
+    "algorithm_settings": {
+      "max_iter": 1000
+    }
+  },
+  "execution_time": 0.011333062999938193,
+  "history_items": [
+    {
+      "performance measure": 0.6535733362825269,
+      "infeasibility measure": 3.533516275671636,
+      "number of unsatisfied constraints": 2,
+      "elapsed time": 0.001019,
+      "number of discipline executions": 0
+    },
+    {
+      "performance measure": 1.05056686496551,
+      "infeasibility measure": 0.045311862792723326,
+      "number of unsatisfied constraints": 1,
+      "elapsed time": 0.003506,
+      "number of discipline executions": 0
+    },
+    {
+      "performance measure": 1.3076520254751505,
+      "infeasibility measure": 0.0022923073768357435,
+      "number of unsatisfied constraints": 1,
+      "elapsed time": 0.004382,
+      "number of discipline executions": 0
+    },
+    {
+      "performance measure": 1.413474020104063,
+      "infeasibility measure": 0.0,
+      "number of unsatisfied constraints": 0,
+      "elapsed time": 0.005504,
+      "number of discipline executions": 0
+    },
+    {
+      "performance measure": 1.3937429537867314,
+      "infeasibility measure": 0.0,
+      "number of unsatisfied constraints": 0,
+      "elapsed time": 0.006903,
+      "number of discipline executions": 0
+    },
+    {
+      "performance measure": 1.3934668633971479,
+      "infeasibility measure": 0.0,
+      "number of unsatisfied constraints": 0,
+      "elapsed time": 0.008308,
+      "number of discipline executions": 0
+    },
+    {
+      "performance measure": 1.393464983197226,
+      "infeasibility measure": 0.0,
+      "number of unsatisfied constraints": 0,
+      "elapsed time": 0.009998,
+      "number of discipline executions": 0
+    }
+  ]
+}
