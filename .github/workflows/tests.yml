@@ -142,7 +142,7 @@ jobs:
           python -m pip install ".[docs]"
       - name: Check intersphinx inventories
         run: |
-          for u in https://docs.python.org/3/objects.inv https://numpy.org/doc/stable/objects.inv https://docs.scipy.org/doc/scipy/objects.inv https://gemseo.readthedocs.io/en/stable/objects.inv; do
+          for u in https://docs.python.org/3/objects.inv https://numpy.org/doc/stable/objects.inv https://docs.scipy.org/doc/scipy/objects.inv https://gemseo.org/objects.inv https://gemseo.org/en/stable/objects.inv https://gemseo.org/en/latest/objects.inv https://gemseo.org/stable/objects.inv https://gemseo.org/6.3/objects.inv https://gemseo.org/en/6.3.3/objects.inv; do
             echo "$u -> $(curl -sL -w ' [%{http_code} %{content_type}]' "$u" | head -c 60 | tr -d '\0' | head -1)"
           done
       - name: Build HTML
