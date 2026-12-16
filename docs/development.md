@@ -30,7 +30,7 @@ sphinx-build -W -b html docs docs/_build/html
 ```
 
 Set `GEMSEO_NLP_DOCS_OFFLINE=1` to build without network access. This skips the
-cross-links to the Python, NumPy, SciPy and GEMSEO documentation. The settings tables
+cross-links to the Python, NumPy and SciPy documentation. The settings tables
 and figures are generated into `docs/_generated/` at build time.
 
 ## Benchmarks

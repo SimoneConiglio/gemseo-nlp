@@ -2,7 +2,7 @@
 
 Build: ``sphinx-build -W -b html docs docs/_build/html``.
 Set ``GEMSEO_NLP_DOCS_OFFLINE=1`` to skip the intersphinx inventories
-(cross-links to Python, NumPy, SciPy and GEMSEO) when there is no network.
+(cross-links to Python, NumPy and SciPy) when there is no network.
 """
 
 from __future__ import annotations
@@ -46,8 +46,9 @@ if os.environ.get("GEMSEO_NLP_DOCS_OFFLINE") != "1":
         "python": ("https://docs.python.org/3", None),
         "numpy": ("https://numpy.org/doc/stable", None),
         "scipy": ("https://docs.scipy.org/doc/scipy", None),
-        "gemseo": ("https://gemseo.readthedocs.io/en/stable", None),
     }
+# GEMSEO's documentation moved from gemseo.readthedocs.io to gemseo.org, which does
+# not serve a Sphinx inventory at the usual locations: GEMSEO names are not linked.
 # Types that autodoc cannot resolve (private GEMSEO classes, Pydantic internals).
 nitpicky = False
 suppress_warnings = ["myst.header"]
