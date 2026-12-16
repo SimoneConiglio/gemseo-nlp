@@ -1,5 +1,7 @@
 # gemseo-nlp
 
+[![tests](https://github.com/SimoneConiglio/gemseo-nlp/actions/workflows/tests.yml/badge.svg)](https://github.com/SimoneConiglio/gemseo-nlp/actions/workflows/tests.yml)
+
 Scalable gradient-based local NLP solvers for [GEMSEO](https://gemseo.org) 6.3: IPOPT and Uno with limited-memory Hessians and sparse constraint Jacobians. Linear constraints are detected and their Jacobians are evaluated only once.
 
 GEMSEO 6.3 has no built-in local solver that both scales to hundreds or thousands of variables and constraints and handles nonlinear equality constraints:
@@ -35,11 +37,27 @@ All algorithms handle bounds, equality and inequality constraints, and require g
 
 ## Installation
 
+Everything installs with pip; no conda is required.
+
 ```bash
-pip install -e ".[uno,test]"              # Uno: wheels on PyPI for Linux, macOS and Windows
-conda install -c conda-forge cyipopt       # IPOPT: cyipopt has no PyPI wheels
-# or: apt install coinor-libipopt-dev liblapack-dev libblas-dev && pip install cyipopt
+pip install -e ".[uno,test]"     # Uno and SciPy algorithms: PyPI wheels for Linux, macOS and Windows
 ```
+
+IPOPT_LM also needs `cyipopt`. PyPI has cyipopt only as source code, with no wheels and no IPOPT binaries, so pip compiles it against an IPOPT library already installed on the system:
+
+```bash
+sudo apt-get install coinor-libipopt-dev liblapack-dev libblas-dev pkg-config   # Debian/Ubuntu
+pip install -e ".[ipopt]"        # builds cyipopt against the system IPOPT
+```
+
+Alternatively, `conda install -c conda-forge cyipopt` gives a prebuilt cyipopt with a newer IPOPT (3.14).
+
+Continuous integration (`.github/workflows/tests.yml`) runs:
+- the full test suite on Linux, Python 3.10–3.13, with IPOPT from apt and Uno from PyPI; a missing backend makes these jobs fail;
+- the Uno and SciPy tests on macOS and Windows with pip only (IPOPT tests skipped);
+- a build and `twine check` of the distributions.
+
+`publish.yml` uploads to PyPI when a GitHub release is published. It uses PyPI trusted publishing, which must first be configured on pypi.org.
 
 The algorithms are registered through the `gemseo_plugins` entry point:
 

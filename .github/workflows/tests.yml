@@ -1,0 +1,78 @@
+name: tests
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  linux-all-backends:
+    # IPOPT: cyipopt is published on PyPI as source only, so it is compiled here
+    # against the system IPOPT library (apt). No conda needed.
+    name: Linux, py${{ matrix.python-version }}, IPOPT + Uno
+    runs-on: ubuntu-24.04
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.10", "3.11", "3.12", "3.13"]
+    env:
+      GEMSEO_NLP_REQUIRE_ALL_BACKENDS: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+          cache: pip
+      - name: Install IPOPT (system library)
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends coinor-libipopt-dev liblapack-dev libblas-dev pkg-config
+      - name: Install package
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install ".[ipopt,uno,test]"
+      - name: Show solver versions
+        run: python -c "import cyipopt, unopy; print('cyipopt', cyipopt.__version__, 'IPOPT', cyipopt.IPOPT_VERSION, 'Uno', unopy.current_uno_version())"
+      - name: Run tests
+        run: python -m pytest -q
+
+  pip-only:
+    # Everything from PyPI wheels: Uno and SciPy algorithms; IPOPT tests are skipped.
+    name: ${{ matrix.os }}, py3.12, pip only (Uno)
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [macos-latest, windows-latest]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install package
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install ".[uno,test]"
+      - name: Run tests
+        run: python -m pytest -q
+
+  package:
+    name: Build and check distributions
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install build twine
+      - run: python -m build
+      - run: python -m twine check --strict dist/*
+      - uses: actions/upload-artifact@v4
+        with:
+          name: dist
+          path: dist/

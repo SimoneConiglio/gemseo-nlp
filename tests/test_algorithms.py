@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import os
 import sys
 from pathlib import Path
 
@@ -17,6 +18,28 @@ from nlpbench import problems as P  # noqa: E402
 from gemseo_nlp._stacked_nlp import StackedNLP  # noqa: E402
 
 ALGOS = ["IPOPT_LM", "UNO_FILTERSQP", "UNO_FUNNELSQP", "UNO_IPM", "TRUST_CONSTR"]
+
+# Python module each algorithm needs; tests of an algorithm whose backend is not
+# installed are skipped, unless GEMSEO_NLP_REQUIRE_ALL_BACKENDS=1 (set in the Linux
+# CI jobs that install every backend), in which case they fail.
+_BACKEND = {"IPOPT_LM": "cyipopt", "UNO_FILTERSQP": "unopy", "UNO_FUNNELSQP": "unopy",
+            "UNO_IPM": "unopy", "TRUST_CONSTR": "scipy"}
+
+
+def _has_module(name: str) -> bool:
+    import importlib.util
+
+    return importlib.util.find_spec(name) is not None
+
+
+@pytest.fixture(autouse=True)
+def _skip_missing_backend(request):
+    callspec = getattr(request.node, "callspec", None)
+    algo = callspec.params.get("algo") if callspec else None
+    if algo and not _has_module(_BACKEND[algo]):
+        if os.environ.get("GEMSEO_NLP_REQUIRE_ALL_BACKENDS") == "1":
+            pytest.fail(f"{_BACKEND[algo]} is required for {algo} but not installed")
+        pytest.skip(f"{_BACKEND[algo]} not installed")
 PROBLEMS = [P.hs006, P.hs007, P.hs014, P.hs021, P.hs028, P.hs035, P.hs040, P.hs043,
             P.hs048, P.hs065, P.hs071, P.hs076, P.power2]
 # TRUST_CONSTR is a barrier method with looser default accuracy.
