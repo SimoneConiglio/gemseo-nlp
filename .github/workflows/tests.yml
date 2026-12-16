@@ -114,8 +114,14 @@ jobs:
         run: |
           python -m pip install --upgrade pip
           python -m pip install ".[ipopt,uno,test]"
+      - name: Inspect the cyipopt install
+        shell: pwsh
+        run: |
+          $pkg = python -c "import importlib.util, os; print(os.path.dirname(importlib.util.find_spec('cyipopt').origin))"
+          Get-ChildItem $pkg | Select-Object Name, Length | Format-Table -AutoSize
+          Get-ChildItem "$env:IPOPTWINDIR\bin" | Select-Object Name | Format-Table -AutoSize
       - name: Show solver versions
-        run: python -c "import cyipopt, unopy; print('cyipopt', cyipopt.__version__, 'IPOPT', cyipopt.IPOPT_VERSION, 'Uno', unopy.current_uno_version())"
+        run: python -c "from gemseo_nlp.ipopt import import_cyipopt; import unopy; c = import_cyipopt(); print('cyipopt', c.__version__, 'IPOPT', c.IPOPT_VERSION, 'Uno', unopy.current_uno_version())"
       - name: Run tests
         run: python -m pytest -q
 

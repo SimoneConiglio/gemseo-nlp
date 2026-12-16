@@ -21,7 +21,27 @@ from gemseo_nlp.settings.ipopt import IPOPT_LM_Settings
 if TYPE_CHECKING:
     from gemseo.algos.optimization_problem import OptimizationProblem
 
-_INF = 1e20  # beyond IPOPT's default nlp_{lower,upper}_bound_inf (1e19)
+_INF = 1e20
+
+
+def import_cyipopt():
+    """Import cyipopt, making IPOPT's DLLs findable on Windows.
+
+    Since Python 3.8, Windows does not use PATH to find the DLLs an extension module
+    depends on. When cyipopt was built against the official COIN-OR binaries
+    (no conda), set ``IPOPTWINDIR`` to the unpacked IPOPT folder: its ``bin``
+    directory is registered with :func:`os.add_dll_directory` before the import.
+    """
+    import os
+    import sys
+
+    if sys.platform == "win32":
+        root = os.environ.get("IPOPTWINDIR")
+        if root and os.path.isdir(os.path.join(root, "bin")):
+            os.add_dll_directory(os.path.join(root, "bin"))
+    import cyipopt
+
+    return cyipopt  # beyond IPOPT's default nlp_{lower,upper}_bound_inf (1e19)
 
 
 @dataclass
@@ -52,7 +72,7 @@ class CyIpoptLibrary(BaseOptimizationLibrary[IPOPT_LM_Settings]):
     }
 
     def _run(self, problem: OptimizationProblem) -> tuple[str, Any]:
-        import cyipopt
+        cyipopt = import_cyipopt()
 
         settings = self._settings
         x_0, lower, upper = get_value_and_bounds(

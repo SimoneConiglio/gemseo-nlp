@@ -29,6 +29,14 @@ _BACKEND = {"IPOPT_LM": "cyipopt", "UNO_FILTERSQP": "unopy", "UNO_FUNNELSQP": "u
 def _has_module(name: str) -> bool:
     import importlib.util
 
+    if name == "cyipopt":
+        from gemseo_nlp.ipopt import import_cyipopt
+
+        try:
+            import_cyipopt()
+        except ImportError:
+            return False
+        return True
     return importlib.util.find_spec(name) is not None
 
 
