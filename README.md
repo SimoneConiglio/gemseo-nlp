@@ -35,29 +35,40 @@ All algorithms handle bounds, equality and inequality constraints, and require g
 - **Bounds:** iterates are projected onto the bounds, and IPOPT's `bound_relax_factor` is 0, because GEMSEO rejects points outside the design space.
 - **GEMSEO's stop signals** (`max_iter`, `max_time`, ...) raised inside solver callbacks are re-raised cleanly. Uno, which swallows callback exceptions, is stopped through its termination callback.
 
-## Installation
-
-Everything installs with pip; no conda is required.
+## Installation (pip only, no conda / Anaconda)
 
 ```bash
 pip install -e ".[uno,test]"     # Uno and SciPy algorithms: PyPI wheels for Linux, macOS and Windows
 ```
 
-IPOPT_LM also needs `cyipopt`. PyPI has cyipopt only as source code, with no wheels and no IPOPT binaries, so pip compiles it against an IPOPT library already installed on the system:
+IPOPT_LM also needs `cyipopt`. PyPI has cyipopt only as source code, with no wheels and no IPOPT binaries. So install IPOPT itself without conda, then let pip compile cyipopt against it. CI tests all three routes:
 
-```bash
-sudo apt-get install coinor-libipopt-dev liblapack-dev libblas-dev pkg-config   # Debian/Ubuntu
-pip install -e ".[ipopt]"        # builds cyipopt against the system IPOPT
-```
+| OS | IPOPT from | Commands | IPOPT version in CI |
+|---|---|---|---|
+| Linux (Debian/Ubuntu) | apt | `sudo apt-get install coinor-libipopt-dev liblapack-dev libblas-dev pkg-config` then `pip install -e ".[ipopt]"` | 3.11.9 (distribution package) |
+| macOS | Homebrew | `brew install ipopt pkg-config` then `pip install -e ".[ipopt]"` | 3.14.20 |
+| Windows | official COIN-OR binaries | see below | 3.14.20 |
 
-Alternatively, `conda install -c conda-forge cyipopt` gives a prebuilt cyipopt with a newer IPOPT (3.14).
+**Windows:**
+1. Download `Ipopt-<version>-win64-msvs2022-md.zip` from <https://github.com/coin-or/Ipopt/releases> and unzip it.
+2. Set `IPOPTWINDIR` to the unzipped folder (the one that contains `bin`, `include` and `lib`), then build:
+   ```bat
+   set IPOPTWINDIR=C:\path\to\Ipopt-3.14.20-win64-msvs2022-md
+   pip install -e ".[ipopt]"
+   ```
+   This needs the Microsoft C++ Build Tools.
+3. Keep `IPOPTWINDIR` set when running. gemseo-nlp then registers `%IPOPTWINDIR%\bin` with `os.add_dll_directory` before importing cyipopt; Python ≥ 3.8 no longer uses PATH for those DLLs. To use cyipopt directly, call `gemseo_nlp.ipopt.import_cyipopt()`.
+
+**Notes:**
+- On Linux, a newer IPOPT than the distribution's can be built from source with [coinbrew](https://github.com/coin-or/coinbrew) and found through `PKG_CONFIG_PATH`.
+- Optional HSL linear solvers (MA27/MA57) need a separate licence.
 
 Continuous integration (`.github/workflows/tests.yml`) runs:
-- the full test suite on Linux, Python 3.10–3.13, with IPOPT from apt and Uno from PyPI; a missing backend makes these jobs fail;
-- the Uno and SciPy tests on macOS and Windows with pip only (IPOPT tests skipped);
+- the full suite on Linux (Python 3.10–3.13, IPOPT from apt), macOS (IPOPT from Homebrew) and Windows (COIN-OR IPOPT binaries); a missing backend makes these jobs fail;
+- pip-only Uno and SciPy jobs on macOS and Windows (IPOPT tests skipped);
 - a build and `twine check` of the distributions.
 
-`publish.yml` uploads to PyPI when a GitHub release is published. It uses PyPI trusted publishing, which must first be configured on pypi.org.
+`publish.yml` uploads gemseo-nlp to PyPI when a GitHub release is published. It uses PyPI trusted publishing, which must first be configured on pypi.org. It publishes gemseo-nlp itself, not IPOPT.
 
 The algorithms are registered through the `gemseo_plugins` entry point:
 
