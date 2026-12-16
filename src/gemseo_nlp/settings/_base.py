@@ -1,9 +1,11 @@
-"""Common settings: GEMSEO's own f/x tolerance criteria are disabled by default.
+"""Common settings of the gemseo-nlp algorithms.
 
-These solvers have a KKT-based termination test; GEMSEO's relative/absolute
-tolerance criteria on successive iterates (``ftol_*``, ``xtol_*``) can stop them
-early on a slow but still converging sequence (the L-BFGS-B issue observed in
-gemseo-box-subdivision), so they are set to 0 here. They can still be set by the user.
+These solvers have a KKT-based termination test. GEMSEO's relative/absolute
+tolerance criteria on successive iterates (``ftol_*``, ``xtol_*``) can stop a solver
+early on a slow but still converging sequence: with the 1e-9 used by GEMSEO's SciPy
+algorithms, L-BFGS-B stopped short of a KKT point in most benchmark runs. They are
+kept at 0 (off) here, explicitly, and can still be set by the user.
+``eq_tolerance`` defaults to 1e-6 instead of GEMSEO's generic 1e-2.
 """
 
 from __future__ import annotations

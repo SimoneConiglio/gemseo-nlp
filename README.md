@@ -11,7 +11,11 @@ GEMSEO 6.3 has no built-in local solver that both scales to hundreds or thousand
 - MMA handles inequality constraints only;
 - the Augmented Lagrangian is slow and fragile.
 
-This plugin fills that gap. See [`docs/REPORT.md`](docs/REPORT.md) for the benchmark (2,133 runs) and [`docs/REVIEW.md`](docs/REVIEW.md) for the review of existing solvers.
+This plugin fills that gap.
+
+**Documentation:** Sphinx sources in [`docs/`](docs/). Build them with `pip install -e ".[docs]" && sphinx-build -b html docs docs/_build/html`, or download the `docs-html` artifact of the latest CI run.
+
+See [`docs/REPORT.md`](docs/REPORT.md) for the benchmark (2,133 runs) and [`docs/REVIEW.md`](docs/REVIEW.md) for the review of existing solvers.
 
 ## Algorithms
 
@@ -30,7 +34,7 @@ All algorithms handle bounds, equality and inequality constraints, and require g
 - **One stacked constraint block** `c_L ≤ c(x) ≤ c_U`, following GEMSEO's `g(x) ≤ 0` convention, with a COO Jacobian structure.
 - **Linear constraints:** constraints whose original function is an `MDOLinearFunction` go first. Their Jacobian is read once at the starting point and never evaluated again. IPOPT gets `jac_c_constant` / `jac_d_constant` when all equality or inequality constraints are linear.
 - **Sparse Jacobians stay sparse.** Without `_SUPPORT_SPARSE_JACOBIAN = True`, GEMSEO converts them to dense arrays, which made IPOPT about 90× slower at n = 3000. Return SciPy sparse Jacobians from your functions to benefit; the sparsity pattern at the starting point is assumed to stay fixed, and the wrapper raises an error if it changes.
-- **The solver's own KKT test decides when to stop.** GEMSEO's `ftol_*` / `xtol_*` criteria default to 0 here: with GEMSEO's defaults they stop gradient solvers early.
+- **The solver's own KKT test decides when to stop.** GEMSEO's `ftol_*` / `xtol_*` criteria default to 0 (off) here. GEMSEO's SciPy algorithms set them to 1e-9, which stopped L-BFGS-B early in the benchmark.
 - **`eq_tolerance` defaults to 1e-6.** GEMSEO's generic default is 1e-2.
 - **Bounds:** iterates are projected onto the bounds, and IPOPT's `bound_relax_factor` is 0, because GEMSEO rejects points outside the design space.
 - **GEMSEO's stop signals** (`max_iter`, `max_time`, ...) raised inside solver callbacks are re-raised cleanly. Uno, which swallows callback exceptions, is stopped through its termination callback.

@@ -18,6 +18,7 @@ dependencies = ["gemseo>=6.3,<7", "numpy", "scipy", "pydantic"]
 ipopt = ["cyipopt>=1.4"]
 uno = ["unopy>=0.4"]
 test = ["pytest"]
+docs = ["sphinx>=8", "furo", "myst-parser>=4", "sphinx-copybutton"]
 
 [project.urls]
 Source = "https://github.com/SimoneConiglio/gemseo-nlp"
