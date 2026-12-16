@@ -61,6 +61,64 @@ jobs:
       - name: Run tests
         run: python -m pytest -q
 
+  macos-ipopt:
+    # No conda: IPOPT from Homebrew, cyipopt compiled by pip against it.
+    name: macOS, py3.12, IPOPT (Homebrew) + Uno
+    runs-on: macos-latest
+    env:
+      GEMSEO_NLP_REQUIRE_ALL_BACKENDS: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install IPOPT (Homebrew)
+        run: brew install ipopt pkg-config
+      - name: Install package
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install ".[ipopt,uno,test]"
+      - name: Show solver versions
+        run: python -c "import cyipopt, unopy; print('cyipopt', cyipopt.__version__, 'IPOPT', cyipopt.IPOPT_VERSION, 'Uno', unopy.current_uno_version())"
+      - name: Run tests
+        run: python -m pytest -q
+
+  windows-ipopt:
+    # No conda: official COIN-OR IPOPT binaries (GitHub release of coin-or/Ipopt),
+    # cyipopt compiled by pip against them through IPOPTWINDIR.
+    name: Windows, py3.12, IPOPT (COIN-OR binaries) + Uno
+    runs-on: windows-latest
+    env:
+      GEMSEO_NLP_REQUIRE_ALL_BACKENDS: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Download IPOPT binaries
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          $release = gh api repos/coin-or/Ipopt/releases/latest | ConvertFrom-Json
+          $asset = $release.assets | Where-Object { $_.name -match 'win64-msvs.*-md\.zip$' } | Select-Object -First 1
+          if (-not $asset) { throw "No win64 MSVC md asset in $($release.tag_name)" }
+          Write-Host "Using $($release.tag_name): $($asset.name)"
+          Invoke-WebRequest -Uri $asset.browser_download_url -OutFile ipopt.zip
+          Expand-Archive ipopt.zip -DestinationPath ipopt_bin
+          $root = (Get-ChildItem ipopt_bin -Recurse -Directory -Filter include | Select-Object -First 1).Parent.FullName
+          Write-Host "IPOPT root: $root"
+          "IPOPTWINDIR=$root" | Out-File -FilePath $env:GITHUB_ENV -Append
+          "$root\bin" | Out-File -FilePath $env:GITHUB_PATH -Append
+      - name: Install package
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install ".[ipopt,uno,test]"
+      - name: Show solver versions
+        run: python -c "import cyipopt, unopy; print('cyipopt', cyipopt.__version__, 'IPOPT', cyipopt.IPOPT_VERSION, 'Uno', unopy.current_uno_version())"
+      - name: Run tests
+        run: python -m pytest -q
+
   package:
     name: Build and check distributions
     runs-on: ubuntu-24.04
