@@ -40,6 +40,9 @@ class TrustConstrLibrary(BaseOptimizationLibrary[TRUST_CONSTR_Settings]):
     _SUPPORT_SPARSE_JACOBIAN: ClassVar[bool] = True
     """Keep sparse Jacobians sparse (GEMSEO densifies them otherwise)."""
 
+    _support_sparse_jacobian: ClassVar[bool] = True
+    """The same switch under its GEMSEO 7 name."""
+
     ALGORITHM_INFOS: ClassVar[dict[str, TrustConstrAlgorithmDescription]] = {
         "TRUST_CONSTR": TrustConstrAlgorithmDescription(
             algorithm_name="TRUST_CONSTR",
