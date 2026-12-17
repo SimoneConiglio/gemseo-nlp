@@ -4,6 +4,13 @@ The full report, with methodology, statistics and limitations, is in {doc}`REPOR
 raw results and the scripts that produced them are in `benchmarks/` (see
 {doc}`development`). This page summarizes them.
 
+:::{note}
+The UNO_\* rows come from an exploratory Uno wrapper written during the spike, before
+Uno's own GEMSEO plugin (`unopy.gemseo`) was known. gemseo-nlp no longer ships that
+wrapper; the tag `spike-2026-12` reproduces these runs. The numbers are kept as
+measurements of Uno's algorithms with sparse Jacobians and an L-BFGS Hessian.
+:::
+
 ## Setup
 
 **Counting.** Every run counts the user-level objective evaluations, objective
@@ -52,8 +59,8 @@ The same comparison with [gemseo-benchmark](https://gitlab.com/gemseo/dev/gemseo
 ## Scaling in the number of variables (E2)
 
 SparseQC with m_eq = m_ineq = m_lin = n/10:
-- IPOPT_LM and UNO_IPM solve every instance, taking 4.1 s and 3.0 s at n = 3000 with
-  about 160 f + g.
+- IPOPT_LM solves every instance, taking 4.1 s at n = 3000 with about 160 f + g.
+  The exploratory UNO_IPM wrapper did the same in 3.0 s.
 - SLSQP times out at n = 1000.
 - On the chained family with m = n − 2, SLSQP ran out of memory (over 11 GB) at
   n = 3000.

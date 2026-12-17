@@ -10,10 +10,6 @@ below are what GEMSEO instantiates.
    :members: CyIpoptLibrary, import_cyipopt
    :exclude-members: ALGORITHM_INFOS
 
-.. automodule:: gemseo_nlp.uno
-   :members: UnoLibrary
-   :exclude-members: ALGORITHM_INFOS
-
 .. automodule:: gemseo_nlp.trust_constr
    :members: TrustConstrLibrary
    :exclude-members: ALGORITHM_INFOS
@@ -26,15 +22,6 @@ below are what GEMSEO instantiates.
    :no-members:
 
 .. autoclass:: gemseo_nlp.settings.IPOPT_LM_Settings
-   :no-members:
-
-.. autoclass:: gemseo_nlp.settings.UNO_IPM_Settings
-   :no-members:
-
-.. autoclass:: gemseo_nlp.settings.UNO_FILTERSQP_Settings
-   :no-members:
-
-.. autoclass:: gemseo_nlp.settings.UNO_FUNNELSQP_Settings
    :no-members:
 
 .. autoclass:: gemseo_nlp.settings.TRUST_CONSTR_Settings

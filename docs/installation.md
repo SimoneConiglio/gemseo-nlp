@@ -2,15 +2,14 @@
 
 Everything installs with **pip**; neither conda nor Anaconda is needed.
 
-## The plugin and the Uno solvers
+## The plugin
 
 ```bash
-pip install "gemseo-nlp[uno]"    # from a clone: pip install -e ".[uno]"
+pip install gemseo-nlp           # from a clone: pip install -e .
 ```
 
-This installs GEMSEO (≥ 6.3, < 7), SciPy and [unopy](https://pypi.org/project/unopy/).
-unopy has wheels for Linux, macOS and Windows, CPython 3.10–3.14. That is enough for
-`UNO_IPM`, `UNO_FILTERSQP`, `UNO_FUNNELSQP` and `TRUST_CONSTR`.
+This installs GEMSEO (≥ 6.3, < 7) and SciPy. That is enough for `TRUST_CONSTR`.
+`IPOPT_LM` also needs cyipopt; see below.
 
 GEMSEO finds the algorithms through the `gemseo_plugins` entry point, so nothing has to
 be imported:
@@ -33,7 +32,7 @@ integration.
 
 ```bash
 sudo apt-get install coinor-libipopt-dev liblapack-dev libblas-dev pkg-config
-pip install "gemseo-nlp[ipopt,uno]"
+pip install "gemseo-nlp[ipopt]"
 ```
 
 The distribution package is IPOPT 3.11.9 on Ubuntu 24.04. A newer IPOPT can be built
@@ -44,7 +43,7 @@ from source with [coinbrew](https://github.com/coin-or/coinbrew) and found throu
 
 ```bash
 brew install ipopt pkg-config
-pip install "gemseo-nlp[ipopt,uno]"
+pip install "gemseo-nlp[ipopt]"
 ```
 
 Homebrew provides IPOPT 3.14.
@@ -59,7 +58,7 @@ Homebrew provides IPOPT 3.14.
 
    ```bat
    set IPOPTWINDIR=C:\path\to\Ipopt-3.14.20-win64-msvs2022-md
-   pip install "gemseo-nlp[ipopt,uno]"
+   pip install "gemseo-nlp[ipopt]"
    ```
 
 4. Keep `IPOPTWINDIR` set when you run your code.
@@ -79,7 +78,6 @@ with `linear_solver="ma57"`.
 
 ```bash
 python -c "from gemseo_nlp.ipopt import import_cyipopt; c = import_cyipopt(); print(c.IPOPT_VERSION)"
-python -c "import unopy; print(unopy.current_uno_version())"
 ```
 
 ## Versions tested
@@ -90,4 +88,3 @@ python -c "import unopy; print(unopy.current_uno_version())"
 | GEMSEO | 6.3.3 |
 | cyipopt | 1.8.0 |
 | IPOPT | 3.11.9 (apt), 3.14.20 (Homebrew, COIN-OR Windows binaries) |
-| unopy / Uno | 0.4.17 / 2.9.3 |

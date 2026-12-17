@@ -13,7 +13,7 @@ jobs:
   linux-all-backends:
     # IPOPT: cyipopt is published on PyPI as source only, so it is compiled here
     # against the system IPOPT library (apt). No conda needed.
-    name: Linux, py${{ matrix.python-version }}, IPOPT + Uno
+    name: Linux, py${{ matrix.python-version }}, IPOPT
     runs-on: ubuntu-24.04
     strategy:
       fail-fast: false
@@ -34,15 +34,15 @@ jobs:
       - name: Install package
         run: |
           python -m pip install --upgrade pip
-          python -m pip install ".[ipopt,uno,test]"
+          python -m pip install ".[ipopt,test]"
       - name: Show solver versions
-        run: python -c "import cyipopt, unopy; print('cyipopt', cyipopt.__version__, 'IPOPT', cyipopt.IPOPT_VERSION, 'Uno', unopy.current_uno_version())"
+        run: python -c "import cyipopt; print('cyipopt', cyipopt.__version__, 'IPOPT', cyipopt.IPOPT_VERSION)"
       - name: Run tests
         run: python -m pytest -q
 
   pip-only:
-    # Everything from PyPI wheels: Uno and SciPy algorithms; IPOPT tests are skipped.
-    name: ${{ matrix.os }}, py3.12, pip only (Uno)
+    # Everything from PyPI wheels: TRUST_CONSTR runs, IPOPT tests are skipped.
+    name: ${{ matrix.os }}, py3.12, pip only (no IPOPT)
     runs-on: ${{ matrix.os }}
     strategy:
       fail-fast: false
@@ -57,13 +57,13 @@ jobs:
       - name: Install package
         run: |
           python -m pip install --upgrade pip
-          python -m pip install ".[uno,test]"
+          python -m pip install ".[test]"
       - name: Run tests
         run: python -m pytest -q
 
   macos-ipopt:
     # No conda: IPOPT from Homebrew, cyipopt compiled by pip against it.
-    name: macOS, py3.12, IPOPT (Homebrew) + Uno
+    name: macOS, py3.12, IPOPT (Homebrew)
     runs-on: macos-latest
     env:
       GEMSEO_NLP_REQUIRE_ALL_BACKENDS: "1"
@@ -77,16 +77,16 @@ jobs:
       - name: Install package
         run: |
           python -m pip install --upgrade pip
-          python -m pip install ".[ipopt,uno,test]"
+          python -m pip install ".[ipopt,test]"
       - name: Show solver versions
-        run: python -c "import cyipopt, unopy; print('cyipopt', cyipopt.__version__, 'IPOPT', cyipopt.IPOPT_VERSION, 'Uno', unopy.current_uno_version())"
+        run: python -c "import cyipopt; print('cyipopt', cyipopt.__version__, 'IPOPT', cyipopt.IPOPT_VERSION)"
       - name: Run tests
         run: python -m pytest -q
 
   windows-ipopt:
     # No conda: official COIN-OR IPOPT binaries (GitHub release of coin-or/Ipopt),
     # cyipopt compiled by pip against them through IPOPTWINDIR.
-    name: Windows, py3.12, IPOPT (COIN-OR binaries) + Uno
+    name: Windows, py3.12, IPOPT (COIN-OR binaries)
     runs-on: windows-latest
     env:
       GEMSEO_NLP_REQUIRE_ALL_BACKENDS: "1"
@@ -113,7 +113,7 @@ jobs:
       - name: Install package
         run: |
           python -m pip install --upgrade pip
-          python -m pip install ".[ipopt,uno,test]"
+          python -m pip install ".[ipopt,test]"
       - name: Inspect the cyipopt install
         shell: pwsh
         run: |
@@ -121,13 +121,13 @@ jobs:
           Get-ChildItem $pkg | Select-Object Name, Length | Format-Table -AutoSize
           Get-ChildItem "$env:IPOPTWINDIR\bin" | Select-Object Name | Format-Table -AutoSize
       - name: Show solver versions
-        run: python -c "from gemseo_nlp.ipopt import import_cyipopt; import unopy; c = import_cyipopt(); print('cyipopt', c.__version__, 'IPOPT', c.IPOPT_VERSION, 'Uno', unopy.current_uno_version())"
+        run: python -c "from gemseo_nlp.ipopt import import_cyipopt; c = import_cyipopt(); print('cyipopt', c.__version__, 'IPOPT', c.IPOPT_VERSION)"
       - name: Run tests
         run: python -m pytest -q
 
   docs:
     # Sphinx build with warnings as errors; the HTML is uploaded as an artifact.
-    # IPOPT and Uno are imported lazily, so the docs need neither.
+    # cyipopt is imported lazily, so the docs do not need IPOPT.
     name: Documentation
     runs-on: ubuntu-24.04
     steps:

@@ -1,6 +1,6 @@
 """Stack GEMSEO constraints into one sparse NLP constraint block.
 
-Solvers such as IPOPT and Uno expect ``c_L <= c(x) <= c_U`` with one Jacobian in
+Solvers such as IPOPT expect ``c_L <= c(x) <= c_U`` with one Jacobian in
 coordinate (COO) format. This module builds that block from an
 :class:`.OptimizationProblem` after GEMSEO's preprocessing (normalization, database):
 
@@ -72,9 +72,9 @@ def _as_2d(jac, n: int):
 class TerminationGuard:
     """Remember a GEMSEO termination criterion raised inside a solver callback.
 
-    Some solvers (e.g. Uno) catch exceptions raised in callbacks and treat them as
-    evaluation errors; the guard keeps the exception so that the library can stop
-    the solver and re-raise it afterwards, as GEMSEO expects.
+    Some solvers catch exceptions raised in callbacks and treat them as evaluation
+    errors; the guard keeps the exception so that the library can stop the solver
+    and re-raise it afterwards, as GEMSEO expects.
     """
 
     def __init__(self) -> None:

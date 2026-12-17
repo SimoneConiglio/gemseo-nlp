@@ -14,11 +14,11 @@
 ## Tests
 
 ```bash
-pip install -e ".[ipopt,uno,test]"
+pip install -e ".[ipopt,test]"
 python -m pytest
 ```
 
-Tests of an algorithm whose backend (cyipopt or unopy) is not installed are skipped.
+Tests of IPOPT_LM are skipped when cyipopt is not installed.
 Set `GEMSEO_NLP_REQUIRE_ALL_BACKENDS=1` to make them fail instead; the CI jobs that
 install every backend do this.
 
@@ -52,10 +52,10 @@ memory.
 
 | Job | What it runs |
 |---|---|
-| Linux, Python 3.10–3.13 | IPOPT from apt, cyipopt compiled by pip, Uno from PyPI |
+| Linux, Python 3.10–3.13 | IPOPT from apt, cyipopt compiled by pip |
 | macOS | IPOPT from Homebrew |
 | Windows | official COIN-OR IPOPT binaries through `IPOPTWINDIR` |
-| macOS and Windows, pip only | Uno and SciPy algorithms, IPOPT tests skipped |
+| macOS and Windows, pip only | TRUST_CONSTR only, IPOPT tests skipped |
 | Package | `python -m build` and `twine check` |
 | Documentation | Sphinx build with warnings as errors |
 

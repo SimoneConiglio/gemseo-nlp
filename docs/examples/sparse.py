@@ -43,7 +43,7 @@ def constraints_jacobian(x):
 
 
 if __name__ == "__main__":
-    for algo in ["IPOPT_LM", "UNO_IPM"]:
+    for algo in ["IPOPT_LM"]:
         design_space = DesignSpace()
         design_space.add_variable("x", N, lower_bound=-2.0, upper_bound=2.0, value=0.0)
         problem = OptimizationProblem(design_space)

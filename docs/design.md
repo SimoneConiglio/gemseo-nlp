@@ -11,7 +11,6 @@ Each solver backend is a subclass of GEMSEO's
 | Class | Module | Algorithms |
 |---|---|---|
 | {class}`~gemseo_nlp.ipopt.CyIpoptLibrary` | `gemseo_nlp.ipopt` | `IPOPT_LM` |
-| {class}`~gemseo_nlp.uno.UnoLibrary` | `gemseo_nlp.uno` | `UNO_IPM`, `UNO_FILTERSQP`, `UNO_FUNNELSQP` |
 | {class}`~gemseo_nlp.trust_constr.TrustConstrLibrary` | `gemseo_nlp.trust_constr` | `TRUST_CONSTR` |
 
 Each algorithm has a Pydantic settings model in {mod}`gemseo_nlp.settings`. They all
@@ -21,7 +20,7 @@ factories scan.
 
 ## One stacked constraint block
 
-IPOPT and Uno expect a single constraint vector `c_L ≤ c(x) ≤ c_U` with one sparse
+IPOPT expects a single constraint vector `c_L ≤ c(x) ≤ c_U` with one sparse
 Jacobian. {class}`~gemseo_nlp._stacked_nlp.StackedNLP` builds it from GEMSEO's
 preprocessed constraints, which are already normalized and backed by GEMSEO's database:
 
@@ -67,12 +66,11 @@ prevent that:
 (`max_iter`, `max_time`, `ftol`, `xtol`, `kkt`, ...) from inside a function evaluation,
 which here means from inside a solver callback.
 
-- **cyipopt** propagates the exception after aborting IPOPT.
-- **Uno** catches exceptions raised in callbacks and treats them as evaluation errors.
-  gemseo-nlp therefore records the exception in a
-  {class}`~gemseo_nlp._stacked_nlp.TerminationGuard`, stops Uno through its termination
-  callback, and re-raises the exception afterwards. GEMSEO then reports the stop as it
-  does for any other algorithm.
+cyipopt propagates the exception after aborting IPOPT, and GEMSEO reports the stop
+as it does for any other algorithm. Every callback also goes through a
+{class}`~gemseo_nlp._stacked_nlp.TerminationGuard`, which records the exception and
+re-raises it after the solve. This is for solvers that catch callback exceptions and
+treat them as evaluation errors; Uno does.
 
 **Default criteria.** GEMSEO's f/x criteria on successive iterates are off by default
 (`ftol_*` and `xtol_*` set to 0, as in GEMSEO's generic settings; its SciPy algorithms
@@ -88,12 +86,10 @@ that folder with {func}`os.add_dll_directory` before importing cyipopt.
 
 ## Known limitations
 
-- IPOPT has no per-constraint linear flag (only `jac_c_constant` and `jac_d_constant`),
-  and Uno's Python API has none at all. Declaring linearity saves Jacobian
-  evaluations, but neither solver keeps linear constraints satisfied at every iterate.
+- IPOPT has no per-constraint linear flag (only `jac_c_constant` and `jac_d_constant`).
+  Declaring linearity saves Jacobian
+  evaluations, but IPOPT does not keep linear constraints satisfied at every iterate.
   SNOPT does, and that matters when a simulation cannot be evaluated outside the region
   the linear constraints define.
 - No exact Hessians are used: GEMSEO functions provide first derivatives only.
-- Uno's SQP presets in the PyPI build use HiGHS for their QP subproblems and do not
-  scale in time beyond a few hundred variables.
 - The sparsity pattern of nonlinear constraint Jacobians is taken at the starting point.

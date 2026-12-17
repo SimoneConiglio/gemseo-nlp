@@ -4,7 +4,7 @@ from gemseo import execute_algo
 from gemseo.problems.optimization.power_2 import Power2
 from gemseo.problems.optimization.rosenbrock import Rosenbrock
 for name, mk in [("Power2", Power2), ("Rosenbrock", Rosenbrock)]:
-    for algo in ["SLSQP", "NLOPT_SLSQP", "IPOPT_LM", "UNO_FILTERSQP", "UNO_FUNNELSQP", "UNO_IPM", "TRUST_CONSTR", "L-BFGS-B", "Augmented_Lagrangian_order_1", "NLOPT_MMA", "MMA"]:
+    for algo in ["SLSQP", "NLOPT_SLSQP", "IPOPT_LM", "TRUST_CONSTR", "L-BFGS-B", "Augmented_Lagrangian_order_1", "NLOPT_MMA", "MMA"]:
         p = mk()
         try:
             kw = {"sub_algorithm_name": "L-BFGS-B", "sub_algorithm_settings": {"max_iter": 300}} if algo.startswith("Aug") else {}

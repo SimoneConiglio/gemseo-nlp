@@ -1,7 +1,7 @@
 # Algorithms
 
-All algorithms handle bounds, equality constraints and inequality constraints. All of
-them require gradients: the objective's and the constraints' Jacobians, analytic or by
+Both algorithms handle bounds, equality constraints and inequality constraints. Both
+require gradients: the objective's and the constraints' Jacobians, analytic or by
 adjoint.
 
 Each table lists the settings an algorithm adds, plus the GEMSEO settings whose default
@@ -26,46 +26,14 @@ calls it through cyipopt's low-level `cyipopt.Problem` interface:
 ```{include} _generated/IPOPT_LM_Settings.md
 ```
 
-## UNO_IPM, UNO_FILTERSQP, UNO_FUNNELSQP
+## Uno
 
-[Uno](https://github.com/cvanaret/Uno) is a modular NLP solver that combines a
-constraint-relaxation strategy, a subproblem (interior point, SQP or SLP) and a
-globalization strategy (filter, funnel, merit function, line search or trust region).
-Its presets reproduce known solvers. gemseo-nlp uses Uno's `LBFGS` Hessian model and
-passes the constraint Jacobian in sparse coordinate form.
-
-| Algorithm | Uno preset | Method |
-|---|---|---|
-| `UNO_IPM` | `ipopt` | filter line-search interior point |
-| `UNO_FILTERSQP` | `filtersqp` | trust-region filter SQP |
-| `UNO_FUNNELSQP` | `funnelsqp` | funnel SQP |
-
-In the PyPI build of Uno, the SQP presets solve their QP subproblems with HiGHS.
-Their time per iteration grew fast with n in the benchmark: 0.29 s per evaluation at
-n = 1000, against 0.013 s for UNO_IPM. Prefer UNO_IPM beyond a few hundred variables.
-
-The Uno Python API has no way to declare a constraint linear. Linear rows still have a
-constant Jacobian that is never re-evaluated.
-
-- **Library:** `unopy` (MIT)
-- **Settings models:** {class}`gemseo_nlp.settings.UNO_IPM_Settings`,
-  {class}`gemseo_nlp.settings.UNO_FILTERSQP_Settings`,
-  {class}`gemseo_nlp.settings.UNO_FUNNELSQP_Settings`
-
-### UNO_IPM
-
-```{include} _generated/UNO_IPM_Settings.md
-```
-
-### UNO_FILTERSQP
-
-```{include} _generated/UNO_FILTERSQP_Settings.md
-```
-
-### UNO_FUNNELSQP
-
-```{include} _generated/UNO_FUNNELSQP_Settings.md
-```
+gemseo-nlp does not wrap [Uno](https://github.com/cvanaret/Uno). Uno ships its own
+GEMSEO plugin, `unopy.gemseo`, with the algorithms `UNO_Filter_SQP`, `UNO_Filter_SLP`,
+`UNO_Funnel_SQP` and `UNO_IPOPT`. It is on Uno's main branch and not yet in a PyPI
+release of unopy (0.4.17 at the time of writing). Uno results in the
+{doc}`benchmarks` come from an exploratory wrapper written during the spike, before
+that plugin was known.
 
 ## TRUST_CONSTR
 

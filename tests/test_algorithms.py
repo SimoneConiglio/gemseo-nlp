@@ -17,13 +17,12 @@ from nlpbench import problems as P  # noqa: E402
 
 from gemseo_nlp._stacked_nlp import StackedNLP  # noqa: E402
 
-ALGOS = ["IPOPT_LM", "UNO_FILTERSQP", "UNO_FUNNELSQP", "UNO_IPM", "TRUST_CONSTR"]
+ALGOS = ["IPOPT_LM", "TRUST_CONSTR"]
 
 # Python module each algorithm needs; tests of an algorithm whose backend is not
 # installed are skipped, unless GEMSEO_NLP_REQUIRE_ALL_BACKENDS=1 (set in the Linux
 # CI jobs that install every backend), in which case they fail.
-_BACKEND = {"IPOPT_LM": "cyipopt", "UNO_FILTERSQP": "unopy", "UNO_FUNNELSQP": "unopy",
-            "UNO_IPM": "unopy", "TRUST_CONSTR": "scipy"}
+_BACKEND = {"IPOPT_LM": "cyipopt", "TRUST_CONSTR": "scipy"}
 
 
 def _has_module(name: str) -> bool:
@@ -109,7 +108,7 @@ def test_stacked_nlp_ordering_and_flags():
                                [[1.0, -2.0], [x_0[0] / 2, 2 * x_0[1]]])
 
 
-@pytest.mark.parametrize("algo", ["IPOPT_LM", "UNO_FILTERSQP", "UNO_IPM"])
+@pytest.mark.parametrize("algo", ["IPOPT_LM", "TRUST_CONSTR"])
 def test_sparse_jacobian_matches_dense(algo):
     spec = P.chained_rosenbrock_trigexp(30, 20)
     _, res_d, _ = _solve(spec, algo, sparse=False, max_iter=2000)

@@ -4,8 +4,9 @@
 
 First version.
 
-- Algorithms `IPOPT_LM` (cyipopt), `UNO_IPM`, `UNO_FILTERSQP` and `UNO_FUNNELSQP`
-  (unopy), and `TRUST_CONSTR` (SciPy).
+- Algorithms `IPOPT_LM` (cyipopt) and `TRUST_CONSTR` (SciPy). An exploratory Uno
+  wrapper used for the benchmark report (tag `spike-2026-12`) was removed, because Uno
+  ships its own GEMSEO plugin (`unopy.gemseo`).
 - All constraints are stacked into one sparse block. Linear constraints
   (`MDOLinearFunction`) keep a constant Jacobian, and sparse Jacobians stay sparse
   (`_SUPPORT_SPARSE_JACOBIAN`).

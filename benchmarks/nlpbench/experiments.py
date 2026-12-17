@@ -83,8 +83,28 @@ def tasks(exp):
     return out
 
 
+def available(task_list):
+    """Drop tasks whose algorithm is not registered in GEMSEO.
+
+    The experiments below are the ones run for the report (tag ``spike-2026-12``).
+    The UNO_* configurations used an exploratory Uno wrapper that gemseo-nlp no
+    longer ships (Uno has its own GEMSEO plugin, ``unopy.gemseo``); check out the
+    tag to rerun them.
+    """
+    from gemseo.algos.opt.factory import OptimizationLibraryFactory
+
+    from nlpbench.harness import ALGORITHMS
+
+    registered = set(OptimizationLibraryFactory().algorithms)
+    kept = [t for t in task_list if ALGORITHMS[t["algo"]]["algo_name"] in registered]
+    skipped = sorted({t["algo"] for t in task_list} - {t["algo"] for t in kept})
+    if skipped:
+        print(f"skipping unavailable algorithms: {', '.join(skipped)}", flush=True)
+    return kept
+
+
 if __name__ == "__main__":
     Path("results").mkdir(exist_ok=True)
     for exp in sys.argv[1:]:
         print(f"=== {exp}", flush=True)
-        run_many(tasks(exp), f"results/{exp}.jsonl", processes=1 if exp == "E6" else 3)
+        run_many(available(tasks(exp)), f"results/{exp}.jsonl", processes=1 if exp == "E6" else 3)

@@ -88,7 +88,6 @@ slower at n = 3000. `docs/examples/sparse.py` solves a problem with 2000 variabl
 
 ```text
 IPOPT_LM: f = 645.193147, feasible = True, 9 iterations, 0.15 s
-UNO_IPM: f = 645.193147, feasible = True, 9 iterations, 0.04 s
 ```
 
 The sparsity pattern found at the starting point is assumed to stay fixed. Positions
@@ -111,11 +110,12 @@ Dense NumPy Jacobians remain supported: their pattern is treated as dense.
   - Keep L-BFGS-B, with `ftol_rel=ftol_abs=xtol_rel=xtol_abs=0` and e.g. `gtol=1e-8`
     (see below). Interior-point methods cost about 3× more on bound-only problems.
 * - General constraints, up to a few hundred variables
-  - `UNO_FILTERSQP` (as cheap as SLSQP in evaluations), or SLSQP.
+  - SLSQP, or `TRUST_CONSTR` when linear constraints should be passed as such.
 * - General constraints, hundreds to thousands of variables or constraints
-  - `IPOPT_LM` or `UNO_IPM`, with sparse Jacobians.
+  - `IPOPT_LM`, with sparse Jacobians.
 * - No IPOPT available
-  - `UNO_IPM`, which installs from PyPI wheels.
+  - Uno's own GEMSEO plugin (`unopy.gemseo`) once released, or `TRUST_CONSTR` for
+    medium sizes.
 ```
 
 ## Stopping criteria and tolerances
@@ -126,7 +126,6 @@ stationarity and complementarity:
 | Algorithm | Main tolerances |
 |---|---|
 | IPOPT_LM | `tol`, `acceptable_tol`, `constr_viol_tol` |
-| UNO_\* | `primal_tolerance`, `dual_tolerance` |
 | TRUST_CONSTR | `gtol`, `xtol`, `barrier_tol` |
 
 GEMSEO's own criteria on successive iterates (`ftol_rel`, `ftol_abs`, `xtol_rel`,
@@ -146,11 +145,9 @@ defaults to 1e-6, as for SciPy's algorithms. GEMSEO's generic default is 1e-2.
 `mu_strategy="adaptive"` reduced IPOPT_LM's evaluations by about 35% on the sparse
 benchmark family. `limited_memory_max_history=20` helps slightly on harder problems.
 The defaults are IPOPT's own values (`monotone`, 6). Any other IPOPT option can be passed
-through `ipopt_options`; any Uno option through `uno_options`:
+through `ipopt_options`:
 
 ```python
 execute_algo(problem, algo_name="IPOPT_LM", max_iter=1000,
              mu_strategy="adaptive", ipopt_options={"nlp_scaling_method": "none"})
-execute_algo(problem, algo_name="UNO_IPM", max_iter=1000,
-             uno_options={"linear_solver": "MUMPS"})
 ```

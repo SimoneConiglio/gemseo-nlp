@@ -1,5 +1,7 @@
 # Step 1: Review of gradient-based local NLP solvers for GEMSEO
 
+> **Update 2026-12-17.** Uno already has a GEMSEO plugin, `unopy.gemseo` (algorithms `UNO_Filter_SQP`, `UNO_Filter_SLP`, `UNO_Funnel_SQP`, `UNO_IPOPT`). It was added by François Gallard to Uno's main branch on 2026-11-18 (Uno PR #705) and is not yet in a PyPI release of unopy, which is why this document missed it. gemseo-nlp has since dropped its own Uno wrapper and focuses on IPOPT. The Uno measurements below come from that exploratory wrapper (tag `spike-2026-12`).
+
 > Step 1 deliverable, written before steps 2–3. Findings from the wrapping and benchmarking (sparse Jacobians densified by GEMSEO, the 1e-2 default equality tolerance, measured performance) are in `REPORT.md`.
 
 Date: 2026-12-16. Environment: Python 3.12 venv, GEMSEO 6.3.3, scipy 1.15.2, numpy 2.3.3, pydantic 2.11.9.

@@ -40,6 +40,8 @@ ALGORITHMS = {
                          sub_algorithm_name="L-BFGS-B",
                          sub_algorithm_settings={"max_iter": 2000}),
     "IPOPT_LM": dict(algo_name="IPOPT_LM"),
+    # Exploratory Uno wrapper, run for the report (tag spike-2026-12); no longer in
+    # gemseo-nlp: Uno ships its own GEMSEO plugin (unopy.gemseo).
     "UNO_FILTERSQP": dict(algo_name="UNO_FILTERSQP"),
     "UNO_FUNNELSQP": dict(algo_name="UNO_FUNNELSQP"),
     "UNO_IPM": dict(algo_name="UNO_IPM"),

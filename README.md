@@ -2,7 +2,7 @@
 
 [![tests](https://github.com/SimoneConiglio/gemseo-nlp/actions/workflows/tests.yml/badge.svg)](https://github.com/SimoneConiglio/gemseo-nlp/actions/workflows/tests.yml)
 
-Scalable gradient-based local NLP solvers for [GEMSEO](https://gemseo.org) 6.3: IPOPT and Uno with limited-memory Hessians and sparse constraint Jacobians. Linear constraints are detected and their Jacobians are evaluated only once.
+Scalable gradient-based local NLP solvers for [GEMSEO](https://gemseo.org) 6.3: IPOPT with a limited-memory Hessian and sparse constraint Jacobians, plus SciPy trust-constr. Linear constraints are detected and their Jacobians are evaluated only once.
 
 GEMSEO 6.3 has no built-in local solver that both scales to hundreds or thousands of variables and constraints and handles nonlinear equality constraints:
 
@@ -22,12 +22,11 @@ See [`docs/REPORT.md`](docs/REPORT.md) for the benchmark (2,133 runs) and [`docs
 | GEMSEO name | Backend | Method | When to use |
 |---|---|---|---|
 | `IPOPT_LM` | IPOPT via `cyipopt` (low-level interface) | interior point, L-BFGS Hessian, sparse KKT | default for large problems with general constraints |
-| `UNO_IPM` | Uno via `unopy` (`ipopt` preset) | interior point, L-BFGS Hessian | same role as IPOPT_LM, pip-installable |
-| `UNO_FILTERSQP` | Uno via `unopy` (`filtersqp` preset) | trust-region filter SQP, L-BFGS Hessian | replaces SLSQP up to a few hundred variables |
-| `UNO_FUNNELSQP` | Uno via `unopy` (`funnelsqp` preset) | funnel SQP, L-BFGS Hessian | alternative to UNO_FILTERSQP |
 | `TRUST_CONSTR` | SciPy `trust-constr` | Byrd–Omojokun SQP / barrier trust region, dense BFGS | small/medium problems; linear constraints become `LinearConstraint` |
 
-All algorithms handle bounds, equality and inequality constraints, and require gradients.
+Both algorithms handle bounds, equality and inequality constraints, and require gradients.
+
+For **Uno**, use the GEMSEO plugin that ships with Uno itself (`unopy.gemseo`, on Uno's main branch, not yet in a PyPI release). An exploratory Uno wrapper used for the benchmark report was removed from gemseo-nlp; the tag `spike-2026-12` keeps it.
 
 ### What the wrappers do
 
@@ -37,12 +36,12 @@ All algorithms handle bounds, equality and inequality constraints, and require g
 - **The solver's own KKT test decides when to stop.** GEMSEO's `ftol_*` / `xtol_*` criteria default to 0 (off) here. GEMSEO's SciPy algorithms set them to 1e-9, which stopped L-BFGS-B early in the benchmark.
 - **`eq_tolerance` defaults to 1e-6.** GEMSEO's generic default is 1e-2.
 - **Bounds:** iterates are projected onto the bounds, and IPOPT's `bound_relax_factor` is 0, because GEMSEO rejects points outside the design space.
-- **GEMSEO's stop signals** (`max_iter`, `max_time`, ...) raised inside solver callbacks are re-raised cleanly. Uno, which swallows callback exceptions, is stopped through its termination callback.
+- **GEMSEO's stop signals** (`max_iter`, `max_time`, ...) raised inside solver callbacks are re-raised cleanly.
 
 ## Installation (pip only, no conda / Anaconda)
 
 ```bash
-pip install -e ".[uno,test]"     # Uno and SciPy algorithms: PyPI wheels for Linux, macOS and Windows
+pip install -e ".[test]"         # TRUST_CONSTR: GEMSEO and SciPy wheels for Linux, macOS and Windows
 ```
 
 IPOPT_LM also needs `cyipopt`. PyPI has cyipopt only as source code, with no wheels and no IPOPT binaries. So install IPOPT itself without conda, then let pip compile cyipopt against it. CI tests all three routes:
@@ -69,7 +68,7 @@ IPOPT_LM also needs `cyipopt`. PyPI has cyipopt only as source code, with no whe
 
 Continuous integration (`.github/workflows/tests.yml`) runs:
 - the full suite on Linux (Python 3.10–3.13, IPOPT from apt), macOS (IPOPT from Homebrew) and Windows (COIN-OR IPOPT binaries); a missing backend makes these jobs fail;
-- pip-only Uno and SciPy jobs on macOS and Windows (IPOPT tests skipped);
+- pip-only jobs on macOS and Windows (TRUST_CONSTR; IPOPT tests skipped);
 - a build and `twine check` of the distributions.
 
 `publish.yml` uploads gemseo-nlp to PyPI when a GitHub release is published. It uses PyPI trusted publishing, which must first be configured on pypi.org. It publishes gemseo-nlp itself, not IPOPT.
@@ -80,16 +79,16 @@ The algorithms are registered through the `gemseo_plugins` entry point:
 from gemseo import execute_algo
 
 execute_algo(problem, algo_name="IPOPT_LM", max_iter=1000, mu_strategy="adaptive")
-execute_algo(problem, algo_name="UNO_IPM", max_iter=1000)
+execute_algo(problem, algo_name="TRUST_CONSTR", max_iter=1000)
 ```
 
 `mu_strategy="adaptive"` cut IPOPT's evaluations by about 35% in the benchmark (E6). The default is IPOPT's own (`monotone`), which is what the benchmark used.
 
 ## Main benchmark results (details in `docs/REPORT.md`)
 
-- **Small problems** (14 Hock–Schittkowski problems + Power2, 10 starting points each): same success rate as SLSQP (93%). Cost relative to SLSQP: UNO_FILTERSQP 1.00×, IPOPT_LM 1.09×, UNO_IPM 1.13×. Augmented_Lagrangian_order_1 costs 8.8×.
+- **Small problems** (14 Hock–Schittkowski problems + Power2, 10 starting points each): same success rate as SLSQP (93%). Cost relative to SLSQP: IPOPT_LM 1.09×. Augmented_Lagrangian_order_1 costs 8.8×.
 - **Scaling** (sparse problems up to n = 3000, m = 900):
-  - IPOPT_LM and UNO_IPM solve 100% of instances in 1–4 s, with 15 ms of solver overhead per evaluation at n = 1000.
+  - IPOPT_LM solves 100% of instances in 1–4 s, with 15 ms of solver overhead per evaluation at n = 1000.
   - SLSQP times out at n = 1000 and runs out of memory (over 11 GB) at n = 3000 with m ≈ n.
 - **Declaring linear constraints:** the same number of iterations, but 0.3–0.6× the wall time.
 - **Bound-only problems:** L-BFGS-B remains the best choice; the interior-point methods cost about 3× more. Set `ftol_rel=ftol_abs=xtol_rel=xtol_abs=0` (and e.g. `gtol=1e-8`): with GEMSEO's defaults, L-BFGS-B reaches a KKT point in only 0–20% of runs; without them, in 100%, at 3% extra cost.
@@ -120,8 +119,8 @@ python -m nlpbench.analyze                          # results/report/
 
 ## Status
 
-Prototype (0.1.0.dev0), written against GEMSEO 6.3.3, cyipopt 1.8 / IPOPT 3.11.9 and unopy 0.4.17 / Uno 2.9.3. Possible upstream paths: fix and extend `gemseo-ipopt`, and add Uno to the GEMSEO plugin family.
+Prototype (0.1.0.dev0), written against GEMSEO 6.3.3 and cyipopt 1.8 / IPOPT 3.11.9 and 3.14.20. A possible upstream path: contribute the sparse and linear-constraint handling to `gemseo-ipopt`.
 
 ## License
 
-LGPL-3.0-or-later, like GEMSEO. The dependencies are separate packages: IPOPT and cyipopt (EPL-2.0), Uno and unopy (MIT), MUMPS (CeCILL-C).
+LGPL-3.0-or-later, like GEMSEO. The dependencies are separate packages: IPOPT and cyipopt (EPL-2.0), MUMPS (CeCILL-C).

@@ -8,7 +8,7 @@ from nlpbench.harness import _run_with_hard_timeout
 out = []
 for n in [100, 300, 1000, 3000]:
     k = n // 10
-    for algo in ["SLSQP", "IPOPT_LM", "UNO_FILTERSQP", "UNO_IPM", "TRUST_CONSTR", "AL1+L-BFGS-B"]:
+    for algo in ["SLSQP", "IPOPT_LM", "TRUST_CONSTR", "AL1+L-BFGS-B"]:
         r = _run_with_hard_timeout(dict(id="o", problem=f"sqc:{n}:{k}:{k}:{k}:0", algo=algo, seed=0,
                                         budget=30, eval_budget=30, timeout=120), mp.get_context("fork"))
         per = r["time"] / max(r["f"], 1)

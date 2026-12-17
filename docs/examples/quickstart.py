@@ -1,5 +1,5 @@
 """Quickstart: a small problem with a nonlinear equality, a nonlinear inequality,
-a linear inequality and bounds, solved with IPOPT_LM and UNO_IPM.
+a linear inequality and bounds, solved with IPOPT_LM and TRUST_CONSTR.
 
 Run: python docs/examples/quickstart.py
 """
@@ -54,12 +54,11 @@ def create_problem() -> OptimizationProblem:
 
 
 if __name__ == "__main__":
-    import gemseo_nlp  # noqa: F401  (registers nothing by itself: the entry point does)
     from gemseo_nlp.settings import IPOPT_LM_Settings
 
     # 1. Algorithm name and keyword settings.
-    result = execute_algo(create_problem(), algo_name="UNO_IPM", max_iter=200)
-    print("UNO_IPM ", result.f_opt, result.x_opt)
+    result = execute_algo(create_problem(), algo_name="TRUST_CONSTR", max_iter=200)
+    print("TRUST_CONSTR", result.f_opt, result.x_opt)
 
     # 2. A Pydantic settings model (validated, auto-completed by IDEs).
     settings = IPOPT_LM_Settings(max_iter=200, mu_strategy="adaptive")

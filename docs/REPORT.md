@@ -1,5 +1,7 @@
 # Scalable gradient-based NLP solvers for GEMSEO: spike report
 
+> **Update 2026-12-17.** Uno already has a GEMSEO plugin, `unopy.gemseo` (algorithms `UNO_Filter_SQP`, `UNO_Filter_SLP`, `UNO_Funnel_SQP`, `UNO_IPOPT`). It was added by François Gallard to Uno's main branch on 2026-11-18 (Uno PR #705) and is not yet in a PyPI release of unopy, which is why this document missed it. gemseo-nlp has since dropped its own Uno wrapper and focuses on IPOPT. The Uno measurements below come from that exploratory wrapper (tag `spike-2026-12`).
+
 Date: 2026-12-16. Paths below are relative to the repository root.
 - Step 1, the review, is in `docs/REVIEW.md`.
 - The generated tables are in `benchmarks/results/report/RESULTS.md` and the figures in `benchmarks/results/report/`.

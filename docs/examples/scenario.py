@@ -11,7 +11,7 @@ from gemseo.problems.mdo.sellar.sellar_2 import Sellar2
 from gemseo.problems.mdo.sellar.sellar_design_space import SellarDesignSpace
 from gemseo.problems.mdo.sellar.sellar_system import SellarSystem
 
-from gemseo_nlp.settings import UNO_FILTERSQP_Settings
+from gemseo_nlp.settings import TRUST_CONSTR_Settings
 
 if __name__ == "__main__":
     disciplines = [Sellar1(), Sellar2(), SellarSystem()]
@@ -32,5 +32,5 @@ if __name__ == "__main__":
     )
     scenario.add_constraint("c_1", constraint_type="ineq")
     scenario.add_constraint("c_2", constraint_type="ineq")
-    scenario.execute(UNO_FILTERSQP_Settings(max_iter=100))
-    print("UNO_FILTERSQP objective:", scenario.optimization_result.f_opt)
+    scenario.execute(TRUST_CONSTR_Settings(max_iter=100))
+    print("TRUST_CONSTR objective:", scenario.optimization_result.f_opt)

@@ -105,13 +105,9 @@ def _generate(app) -> None:  # noqa: ARG001
     """Write settings tables and copy benchmark figures into docs/_generated."""
     from gemseo_nlp.settings import IPOPT_LM_Settings
     from gemseo_nlp.settings import TRUST_CONSTR_Settings
-    from gemseo_nlp.settings import UNO_FILTERSQP_Settings
-    from gemseo_nlp.settings import UNO_FUNNELSQP_Settings
-    from gemseo_nlp.settings import UNO_IPM_Settings
 
     GENERATED.mkdir(exist_ok=True)
-    for cls in (IPOPT_LM_Settings, UNO_FILTERSQP_Settings, UNO_FUNNELSQP_Settings,
-                UNO_IPM_Settings, TRUST_CONSTR_Settings):
+    for cls in (IPOPT_LM_Settings, TRUST_CONSTR_Settings):
         (GENERATED / f"{cls.__name__}.md").write_text(_settings_table(cls))
     figures = GENERATED / "figures"
     figures.mkdir(exist_ok=True)

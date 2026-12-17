@@ -2,6 +2,8 @@
 
 Targets per problem: f* + (f(x0) - f*) * 10^-k, k = 1..8 (known optima), feasibility
 measured by gemseo-benchmark from GEMSEO's database with the problems' tolerances.
+The UNO_* curves of the published figure come from the exploratory Uno wrapper of
+tag ``spike-2026-12``; it is no longer part of gemseo-nlp.
 The Augmented Lagrangian is not included: its sub-problems are evaluated outside the
 top-level database that gemseo-benchmark reads, so its history would be incomplete.
 """
@@ -53,8 +55,6 @@ def main():
         AlgorithmConfiguration(settings("SLSQP"), "SLSQP"),
         AlgorithmConfiguration(settings("NLOPT_SLSQP"), "NLOPT_SLSQP"),
         AlgorithmConfiguration(settings("IPOPT_LM"), "IPOPT_LM"),
-        AlgorithmConfiguration(settings("UNO_FILTERSQP"), "UNO_FILTERSQP"),
-        AlgorithmConfiguration(settings("UNO_IPM"), "UNO_IPM"),
         AlgorithmConfiguration(settings("TRUST_CONSTR"), "TRUST_CONSTR"),
     )
     problems = []
