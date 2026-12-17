@@ -125,28 +125,6 @@ jobs:
       - name: Run tests
         run: python -m pytest -q
 
-  docs:
-    # Sphinx build with warnings as errors; the HTML is uploaded as an artifact.
-    # cyipopt is imported lazily, so the docs do not need IPOPT.
-    name: Documentation
-    runs-on: ubuntu-24.04
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
-          cache: pip
-      - name: Install package with docs extras
-        run: |
-          python -m pip install --upgrade pip
-          python -m pip install ".[docs]"
-      - name: Build HTML
-        run: python -m sphinx -W --keep-going -b html docs docs/_build/html
-      - uses: actions/upload-artifact@v4
-        with:
-          name: docs-html
-          path: docs/_build/html/
-
   package:
     name: Build and check distributions
     runs-on: ubuntu-24.04

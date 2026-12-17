@@ -1,6 +1,7 @@
 # gemseo-nlp
 
 [![tests](https://github.com/SimoneConiglio/gemseo-nlp/actions/workflows/tests.yml/badge.svg)](https://github.com/SimoneConiglio/gemseo-nlp/actions/workflows/tests.yml)
+[![docs](https://github.com/SimoneConiglio/gemseo-nlp/actions/workflows/docs.yml/badge.svg)](https://simoneconiglio.github.io/gemseo-nlp/)
 
 Scalable gradient-based local NLP solvers for [GEMSEO](https://gemseo.org) 6.3: IPOPT with a limited-memory Hessian and sparse constraint Jacobians, plus SciPy trust-constr. Linear constraints are detected and their Jacobians are evaluated only once.
 
@@ -13,7 +14,7 @@ GEMSEO 6.3 has no built-in local solver that both scales to hundreds or thousand
 
 This plugin fills that gap.
 
-**Documentation:** Sphinx sources in [`docs/`](docs/). Build them with `pip install -e ".[docs]" && sphinx-build -b html docs docs/_build/html`, or download the `docs-html` artifact of the latest CI run.
+**Documentation:** <https://simoneconiglio.github.io/gemseo-nlp/>, built with Sphinx from [`docs/`](docs/). To build it locally: `pip install -e ".[docs]" && sphinx-build -b html docs docs/_build/html`.
 
 See [`docs/REPORT.md`](docs/REPORT.md) for the benchmark (2,133 runs) and [`docs/REVIEW.md`](docs/REVIEW.md) for the review of existing solvers.
 
@@ -70,6 +71,8 @@ Continuous integration (`.github/workflows/tests.yml`) runs:
 - the full suite on Linux (Python 3.10–3.13, IPOPT from apt), macOS (IPOPT from Homebrew) and Windows (COIN-OR IPOPT binaries); a missing backend makes these jobs fail;
 - pip-only jobs on macOS and Windows (TRUST_CONSTR; IPOPT tests skipped);
 - a build and `twine check` of the distributions.
+
+`docs.yml` builds the Sphinx documentation on every push and pull request, with warnings as errors, and deploys it to GitHub Pages from `main`.
 
 `publish.yml` uploads gemseo-nlp to PyPI when a GitHub release is published. It uses PyPI trusted publishing, which must first be configured on pypi.org. It publishes gemseo-nlp itself, not IPOPT.
 

@@ -57,7 +57,10 @@ memory.
 | Windows | official COIN-OR IPOPT binaries through `IPOPTWINDIR` |
 | macOS and Windows, pip only | TRUST_CONSTR only, IPOPT tests skipped |
 | Package | `python -m build` and `twine check` |
-| Documentation | Sphinx build with warnings as errors |
+
+`.github/workflows/docs.yml` builds the documentation on every push and pull request,
+with warnings as errors, and publishes it to GitHub Pages from `main`:
+<https://simoneconiglio.github.io/gemseo-nlp/>.
 
 `.github/workflows/publish.yml` publishes to PyPI on a GitHub release, using trusted
 publishing.

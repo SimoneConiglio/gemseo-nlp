@@ -54,6 +54,7 @@ nitpicky = False
 suppress_warnings = ["myst.header"]
 
 html_theme = "furo"
+html_baseurl = "https://simoneconiglio.github.io/gemseo-nlp/"
 html_title = f"gemseo-nlp {release}"
 html_theme_options = {
     "source_repository": "https://github.com/SimoneConiglio/gemseo-nlp",
