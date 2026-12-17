@@ -86,7 +86,7 @@ def tasks(exp):
 def available(task_list):
     """Drop tasks whose algorithm is not registered in GEMSEO.
 
-    The experiments below are the ones run for the report (tag ``spike-2026-12``).
+    The experiments below are the ones run for the report (branch ``spike-2026-12``).
     The UNO_* configurations used an exploratory Uno wrapper that gemseo-nlp no
     longer ships (Uno has its own GEMSEO plugin, ``unopy.gemseo``); check out the
     tag to rerun them.

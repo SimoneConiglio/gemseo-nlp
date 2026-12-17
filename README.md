@@ -26,7 +26,7 @@ See [`docs/REPORT.md`](docs/REPORT.md) for the benchmark (2,133 runs) and [`docs
 
 Both algorithms handle bounds, equality and inequality constraints, and require gradients.
 
-For **Uno**, use the GEMSEO plugin that ships with Uno itself (`unopy.gemseo`, on Uno's main branch, not yet in a PyPI release). An exploratory Uno wrapper used for the benchmark report was removed from gemseo-nlp; the tag `spike-2026-12` keeps it.
+For **Uno**, use the GEMSEO plugin that ships with Uno itself (`unopy.gemseo`, on Uno's main branch, not yet in a PyPI release). An exploratory Uno wrapper used for the benchmark report was removed from gemseo-nlp; the branch `spike-2026-12` keeps it.
 
 ### What the wrappers do
 

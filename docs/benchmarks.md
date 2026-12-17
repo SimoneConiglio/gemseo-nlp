@@ -7,7 +7,7 @@ raw results and the scripts that produced them are in `benchmarks/` (see
 :::{note}
 The UNO_\* rows come from an exploratory Uno wrapper written during the spike, before
 Uno's own GEMSEO plugin (`unopy.gemseo`) was known. gemseo-nlp no longer ships that
-wrapper; the tag `spike-2026-12` reproduces these runs. The numbers are kept as
+wrapper; the branch `spike-2026-12` reproduces these runs. The numbers are kept as
 measurements of Uno's algorithms with sparse Jacobians and an L-BFGS Hessian.
 :::
 
